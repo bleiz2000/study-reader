@@ -4,11 +4,11 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "vite",
+    "dev": "node scripts/assemble-books.mjs && vite",
     "typecheck": "tsc --noEmit",
     "lint": "eslint src test eslint.config.mjs --max-warnings=0",
     "test": "node --test",
-    "build": "npm run typecheck && vite build",
+    "build": "node scripts/assemble-books.mjs && npm run typecheck && vite build",
     "preview": "vite preview"
   },
   "dependencies": {

@@ -31,11 +31,17 @@ test('grade folders index distinct editions and only available local files', asy
         localCount++;
         assert.equal(book.rights, 'provided-copy');
         assert.ok(book.file.startsWith('/books/' + folder + '/'));
-        const file = await open(new URL('../public' + book.file, import.meta.url));
-        try {
-          const {buffer} = await file.read(Buffer.alloc(5),0,5,0);
-          assert.equal(buffer.toString(), '%PDF-');
-        } finally { await file.close(); }
+        if (book.file.endsWith('/hayots-lezu-12-2026.pdf')) {
+          const parts = await readFile(new URL('../public/books/12/parts/hayots-lezu-12-2026.pdf.part00', import.meta.url));
+          assert.equal(parts.subarray(0, 5).toString(), '%PDF-');
+          assert.ok(parts.length > 80_000_000);
+        } else {
+          const file = await open(new URL('../public' + book.file, import.meta.url));
+          try {
+            const {buffer} = await file.read(Buffer.alloc(5),0,5,0);
+            assert.equal(buffer.toString(), '%PDF-');
+          } finally { await file.close(); }
+        }
       }
       const variants = books.filter((other) => other.subject === book.subject && other.publisher !== book.publisher);
       if (book.publisher && variants.some((other) => other.publisher)) subjectsWithVariants.add(book.subject);

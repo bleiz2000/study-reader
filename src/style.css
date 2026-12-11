@@ -596,9 +596,13 @@ mark[data-ink] { cursor: pointer; }
 }
 
 .pdf-page-stack { display: grid; width: 100%; }
-.pdf-page-layer { grid-area: 1 / 1; min-width: 0; }
-.pdf-page-layer[data-pending="true"] { visibility: hidden; }
+.pdf-page-layer { grid-area: 1 / 1; min-width: 0; opacity: 1; transform: translateX(0); transition: opacity 180ms ease-out, transform 180ms ease-out; }
+.pdf-page-layer[data-pending="true"] { visibility: hidden; opacity: 0; }
+.pdf-page-layer[data-pending="true"][data-direction="next"] { transform: translateX(1.5%); }
+.pdf-page-layer[data-pending="true"][data-direction="previous"] { transform: translateX(-1.5%); }
 .pdf-page-layer[data-pending="true"] canvas { visibility: hidden !important; }
+:root[data-lite="true"] .pdf-page-layer { transition: none; }
+@media (prefers-reduced-motion: reduce) { .pdf-page-layer { transition: none; } }
 .pdf-viewport[data-layout="singlePage"] .pdf-page-stack { margin-block: auto; }
 [data-theme="dark"] .pdf-sheet[data-status="loading"] { background: var(--background); color: var(--ink); }
 .pdf-sheet[data-inverted="true"] { background: #1a1a1a; color: #f3f3f0; }

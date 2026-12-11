@@ -24,6 +24,7 @@ export default function PdfPages({file, page, onPage, dark, lite, t, book, profi
   const [editedPage, setEditedPage] = useState<{from: number; value: string}>();
   const [pageText, setPageText] = useState<{page:number; text:string}>();
   const swipeStart = useRef<{x:number; y:number; pointerId?:number}>();
+  const flipDirection = useRef<'next' | 'previous'>('next');
   const pageCount = document?.numPages ?? 0;
   const current = Math.max(1, Math.min(page, pageCount));
   const inputValue = editedPage?.from === current ? editedPage.value : String(current);
@@ -31,6 +32,11 @@ export default function PdfPages({file, page, onPage, dark, lite, t, book, profi
   const previousCanvas = !textOpen && paintedPage !== undefined && paintedPage !== current ? paintedPage : undefined;
   const continuous = layout === 'continuous' && !textOpen;
   const {viewport, track} = useContinuous(continuous && pageCount > 0, current, next => onPage(next, true));
+
+  function turnToPage(next: number) {
+    flipDirection.current = next > current ? 'next' : 'previous';
+    onPage(next);
+  }
 
   function canStartSwipe(target: EventTarget | null) {
     return !continuous && !textOpen && !(target instanceof Element &&
@@ -45,7 +51,7 @@ export default function PdfPages({file, page, onPage, dark, lite, t, book, profi
     const deltaY = y - start.y;
     if (Math.abs(deltaX) < 40 || Math.abs(deltaX) < Math.abs(deltaY)) return;
     const next = current + (deltaX < 0 ? 1 : -1);
-    if (next >= 1 && next <= pageCount) onPage(next);
+    if (next >= 1 && next <= pageCount) turnToPage(next);
   }
 
   function startPointerSwipe(event: PointerEvent<HTMLDivElement>) {
@@ -147,7 +153,7 @@ export default function PdfPages({file, page, onPage, dark, lite, t, book, profi
         : <div className="pdf-page-stack">
             {(previousCanvas === undefined ? [current] : [previousCanvas, current]).map(number =>
               <div key={number} className="pdf-page-layer" data-pending={number === current && previousCanvas !== undefined}
-                aria-hidden={number !== current || undefined}>
+                aria-hidden={number !== current || undefined} data-direction={flipDirection.current}>
                 <PdfCanvas {...{document,ratio,dark,lite,t}} page={number} lazy={false} preset={profile.preset}
                   onSettled={number === current ? setPaintedPage : undefined} />
               </div>)}
@@ -161,11 +167,11 @@ export default function PdfPages({file, page, onPage, dark, lite, t, book, profi
       const number = Number(new FormData(event.currentTarget).get('page'));
       if (Number.isInteger(number) && number >= 1 && number <= pageCount) {
         setEditedPage(undefined);
-        onPage(number);
+        turnToPage(number);
       }
     }}>
       <button type="button" className="icon-button" disabled={current === 1} aria-label={t('previousPdfPage')} title={t('previousPdfPage')}
-        onClick={() => { setEditedPage(undefined); onPage(current - 1); }}><Icon name="left" /></button>
+        onClick={() => { setEditedPage(undefined); turnToPage(current - 1); }}><Icon name="left" /></button>
       <div className="pdf-page-entry">
         <label className="reader-page-count">
           <span>{t('pageNumberLabel')}</span>
@@ -180,7 +186,7 @@ export default function PdfPages({file, page, onPage, dark, lite, t, book, profi
         </button>
       </div>
       <button type="button" className="icon-button" disabled={current === pageCount} aria-label={t('nextPdfPage')} title={t('nextPdfPage')}
-        onClick={() => { setEditedPage(undefined); onPage(current + 1); }}><Icon name="right" /></button>
+        onClick={() => { setEditedPage(undefined); turnToPage(current + 1); }}><Icon name="right" /></button>
     </form>}
   </div>;
 }

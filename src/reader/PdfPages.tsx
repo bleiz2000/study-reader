@@ -1,4 +1,4 @@
-import { useEffect, useLayoutEffect, useRef, useState, type RefObject, type TouchEvent } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState, type PointerEvent, type RefObject, type TouchEvent } from 'react';
 import type { PDFDocumentProxy } from 'pdfjs-dist';
 import { loadPdf, type PdfLoadProgress } from '../adapters/pdf';
 import { PdfLoading } from './PdfLoading';
@@ -23,7 +23,7 @@ export default function PdfPages({file, page, onPage, dark, lite, t, book, profi
   const [paintedPage, setPaintedPage] = useState<number>();
   const [editedPage, setEditedPage] = useState<{from: number; value: string}>();
   const [pageText, setPageText] = useState<{page:number; text:string}>();
-  const swipeStart = useRef<{x:number; y:number}>();
+  const swipeStart = useRef<{x:number; y:number; pointerId?:number}>();
   const pageCount = document?.numPages ?? 0;
   const current = Math.max(1, Math.min(page, pageCount));
   const inputValue = editedPage?.from === current ? editedPage.value : String(current);
@@ -32,10 +32,40 @@ export default function PdfPages({file, page, onPage, dark, lite, t, book, profi
   const continuous = layout === 'continuous' && !textOpen;
   const {viewport, track} = useContinuous(continuous && pageCount > 0, current, next => onPage(next, true));
 
-  function startSwipe(event: TouchEvent<HTMLDivElement>) {
+  function canStartSwipe(target: EventTarget | null) {
+    return !continuous && !textOpen && !(target instanceof Element &&
+      target.closest('button, a, input, textarea, select, [role="button"]'));
+  }
+
+  function finishSwipe(x: number, y: number, pointerId?: number) {
+    const start = swipeStart.current;
+    swipeStart.current = undefined;
+    if (!start || (start.pointerId !== undefined && start.pointerId !== pointerId) || continuous || textOpen) return;
+    const deltaX = x - start.x;
+    const deltaY = y - start.y;
+    if (Math.abs(deltaX) < 40 || Math.abs(deltaX) < Math.abs(deltaY)) return;
+    const next = current + (deltaX < 0 ? 1 : -1);
+    if (next >= 1 && next <= pageCount) onPage(next);
+  }
+
+  function startPointerSwipe(event: PointerEvent<HTMLDivElement>) {
+    if (event.pointerType !== 'touch' || !event.isPrimary || !canStartSwipe(event.target)) {
+      swipeStart.current = undefined;
+      return;
+    }
+    swipeStart.current = {x:event.clientX,y:event.clientY,pointerId:event.pointerId};
+    event.currentTarget.setPointerCapture(event.pointerId);
+  }
+
+  function endPointerSwipe(event: PointerEvent<HTMLDivElement>) {
+    if (swipeStart.current?.pointerId !== event.pointerId) return;
+    finishSwipe(event.clientX,event.clientY,event.pointerId);
+  }
+
+  function startTouchSwipe(event: TouchEvent<HTMLDivElement>) {
+    if ('PointerEvent' in window) return;
     const target = event.target;
-    if (continuous || textOpen || event.touches.length !== 1 ||
-      (target instanceof Element && target.closest('button, a, input, textarea, select, [role="button"]'))) {
+    if (event.touches.length !== 1 || !canStartSwipe(target)) {
       swipeStart.current = undefined;
       return;
     }
@@ -43,16 +73,14 @@ export default function PdfPages({file, page, onPage, dark, lite, t, book, profi
     swipeStart.current = {x:touch.clientX,y:touch.clientY};
   }
 
-  function endSwipe(event: TouchEvent<HTMLDivElement>) {
-    const start = swipeStart.current;
-    swipeStart.current = undefined;
-    if (!start || continuous || textOpen || event.changedTouches.length !== 1) return;
+  function endTouchSwipe(event: TouchEvent<HTMLDivElement>) {
+    if ('PointerEvent' in window || event.changedTouches.length !== 1) return;
     const touch = event.changedTouches[0];
-    const deltaX = touch.clientX - start.x;
-    const deltaY = touch.clientY - start.y;
-    if (Math.abs(deltaX) < 48 || Math.abs(deltaX) < Math.abs(deltaY) * 1.25) return;
-    const next = current + (deltaX < 0 ? 1 : -1);
-    if (next >= 1 && next <= pageCount) onPage(next);
+    finishSwipe(touch.clientX,touch.clientY);
+  }
+
+  function cancelTouchSwipe() {
+    if (!('PointerEvent' in window)) swipeStart.current = undefined;
   }
 
   useEffect(() => {
@@ -101,7 +129,9 @@ export default function PdfPages({file, page, onPage, dark, lite, t, book, profi
 
   return <div className="pdf-pages">
     <div ref={viewport} className="reader-viewport pdf-viewport" data-reading-scroll="" data-layout={layout}
-      onScroll={track} onTouchStart={startSwipe} onTouchEnd={endSwipe} onTouchCancel={() => { swipeStart.current = undefined; }}>
+      onScroll={track} onPointerDown={startPointerSwipe} onPointerUp={endPointerSwipe}
+      onPointerCancel={() => { swipeStart.current = undefined; }}
+      onTouchStart={startTouchSwipe} onTouchEnd={endTouchSwipe} onTouchCancel={cancelTouchSwipe}>
       {loadFailed ? <p className="error-text pdf-state" role="status">{t('pdfPageError')}</p> :
         !document && <PdfLoading t={t} percent={shownTotal ? percent : undefined} meta={loadingMeta} />}
       {textOpen && document && pageText?.page !== current &&

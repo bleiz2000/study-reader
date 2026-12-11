@@ -5,8 +5,12 @@ import workerUrl from 'pdfjs-dist/legacy/build/pdf.worker.mjs?url';
 
 GlobalWorkerOptions.workerSrc = workerUrl;
 
-export function loadPdf(url: string) {
-  return getDocument({ url, disableAutoFetch: true, disableStream: true, useWasm: false });
+export type PdfLoadProgress = { loaded: number; total: number };
+
+export function loadPdf(url: string, onProgress?: (progress: PdfLoadProgress) => void) {
+  const task = getDocument({ url, disableAutoFetch: true, disableStream: true, useWasm: false });
+  if (onProgress) task.onProgress = onProgress;
+  return task;
 }
 
 function drawOriginalImages(source: HTMLCanvasElement, target: HTMLCanvasElement, positions: ArrayLike<number>) {

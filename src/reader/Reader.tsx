@@ -7,6 +7,7 @@ import { Icon } from '../icons';
 import { useReadingAnchor } from './useReadingAnchor';
 import { MiniNotebook } from './MiniNotebook';
 import { Bookmarks } from './Bookmarks';
+import { PdfLoading } from './PdfLoading';
 import { AnnotatedParagraph } from './AnnotatedParagraph';
 import { ReaderFrame, LayoutPicker, Tool, type Layout } from './ReaderFrame';
 import { FilterPicker } from './FilterPicker';
@@ -138,7 +139,7 @@ function PdfReader({ book, profile, t, update, favorites }: ReaderProps & { book
       <a className="button text-button" href={file || undefined} download={book.title}>{t('download')}</a>
       {'source' in book && <button className="button text-button" onClick={() => { setPopup(null); setInfo(true); }}>{t('bookInfo')}</button>}
     </>}>
-    {showPdfPages ? <Suspense fallback={<p className="muted pdf-state" role="status">{t('opening')}</p>}>
+    {showPdfPages ? <Suspense fallback={<div className="pdf-pages"><PdfLoading t={t} /></div>}>
       {file && <PdfPages book={book.id} {...{profile,update,target,textOpen,layout,documentRef,file,page,t}}
         dark={profile.darkPdf} lite={profile.lite} onPage={(number, scrolling) => {
           if (!scrolling) setTarget({id:''});

@@ -6,10 +6,12 @@ import type { Locale } from './storage';
 const dictionaries = { ru, en, 'hy-AM': hy } satisfies Record<Locale, typeof ru>;
 
 export type Key = keyof typeof ru;
-export type Translate = (key: Key, values?: Record<string, number>) => string;
+export type Translate = (key: Key, values?: Record<string, string | number>) => string;
 
 export function translate(locale: Locale): Translate {
-  return (key, values = {}) => (dictionaries[locale][key] ?? key).replace(/\{(\w+)\}/g, (token, name: string) => (
-    name in values ? new Intl.NumberFormat(locale).format(values[name]) : token
-  ));
+  return (key, values = {}) => (dictionaries[locale][key] ?? key).replace(/\{(\w+)\}/g, (token, name: string) => {
+    if (!(name in values)) return token;
+    const value = values[name];
+    return typeof value === 'number' ? new Intl.NumberFormat(locale).format(value) : value;
+  });
 }

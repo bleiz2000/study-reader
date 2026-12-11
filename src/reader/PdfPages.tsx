@@ -1,6 +1,8 @@
 import { useEffect, useLayoutEffect, useState, type RefObject } from 'react';
 import type { PDFDocumentProxy } from 'pdfjs-dist';
-import { loadPdf } from '../adapters/pdf';
+import { loadPdf, type PdfLoadProgress } from '../adapters/pdf';
+import { PdfLoading } from './PdfLoading';
+import { formatBytes, percentLoaded } from './pdfProgress';
 import type { Translate } from '../i18n';
 import type { Profile } from '../storage';
 import { AnnotatedParagraph } from './AnnotatedParagraph';
@@ -17,6 +19,7 @@ export default function PdfPages({file, page, onPage, dark, lite, t, book, profi
   const [document, setDocument] = useState<PDFDocumentProxy>();
   const [ratio, setRatio] = useState(.707);
   const [loadFailed, setLoadFailed] = useState(false);
+  const [progress, setProgress] = useState<PdfLoadProgress>();
   const [paintedPage, setPaintedPage] = useState<number>();
   const [editedPage, setEditedPage] = useState<{from: number; value: string}>();
   const [pageText, setPageText] = useState<{page:number; text:string}>();
@@ -30,7 +33,10 @@ export default function PdfPages({file, page, onPage, dark, lite, t, book, profi
 
   useEffect(() => {
     let active = true;
-    const loading = loadPdf(file);
+    setProgress(undefined);
+    const loading = loadPdf(file, next => {
+      if (active) setProgress(next);
+    });
     loading.promise.then(async loaded => {
       const first = await loaded.getPage(1);
       if (!active) return;
@@ -60,10 +66,19 @@ export default function PdfPages({file, page, onPage, dark, lite, t, book, profi
     return () => { active = false; };
   }, [current,document,textOpen]);
 
+  const shownTotal = progress && progress.total > 0 ? progress.total : 0;
+  const percent = progress ? percentLoaded(progress.loaded, shownTotal) : 0;
+  const loadedLabel = formatBytes(progress?.loaded ?? 0, profile.locale);
+  const totalLabel = formatBytes(shownTotal, profile.locale);
+  const loadingMeta = progress ? (shownTotal
+    ? t('pdfLoadingProgress', {loaded: loadedLabel, total: totalLabel, percent})
+    : t('pdfLoadingBytesUnknown', {loaded: loadedLabel})) : undefined;
+  const waitingFirstPage = Boolean(document) && !textOpen && !continuous && paintedPage === undefined;
+
   return <div className="pdf-pages">
     <div ref={viewport} className="reader-viewport pdf-viewport" data-reading-scroll="" data-layout={layout} onScroll={track}>
       {loadFailed ? <p className="error-text pdf-state" role="status">{t('pdfPageError')}</p> :
-        !document && <p className="muted pdf-state" role="status">{t('opening')}</p>}
+        !document && <PdfLoading t={t} percent={shownTotal ? percent : undefined} meta={loadingMeta} />}
       {textOpen && document && pageText?.page !== current &&
         <p className="pdf-text-pending text-document" data-preset={profile.preset} role="status">{t('opening')}</p>}
       {textOpen && pageText?.page === current && <article ref={documentRef} className="text-document pdf-text"
@@ -82,6 +97,9 @@ export default function PdfPages({file, page, onPage, dark, lite, t, book, profi
                   onSettled={number === current ? setPaintedPage : undefined} />
               </div>)}
           </div>)}
+      {waitingFirstPage && <div className="pdf-loading-overlay">
+        <PdfLoading t={t} percent={shownTotal ? percent : undefined} meta={loadingMeta} />
+      </div>}
     </div>
     {pageCount > 0 && <form className="pdf-pagination reader-pagination" onSubmit={event => {
       event.preventDefault();

@@ -1,0 +1,313 @@
+[
+  {
+    "id": "hy-8-13b7ca03af6f",
+    "grade": 8,
+    "subject": "Անգլերեն",
+    "title": "Անգլերեն 8",
+    "author": "Ք․ Խոխիաշվիլի, Լ․ Ստեփանյան, Ա․ Առաքելյան",
+    "publisher": "Հայաստանի մանուկներ",
+    "year": 2024,
+    "source": "https://lib.armedu.am/article/24801",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-8-4db992657022",
+    "grade": 8,
+    "subject": "Անգլերեն",
+    "title": "Անգլերեն 8",
+    "author": "Մ․ Ամիրաղյան, Կ․ Պողոսյան, Ք․ Տոնոյան, Գ․ Վարդանյան",
+    "publisher": "Մարի",
+    "year": 2024,
+    "source": "https://lib.armedu.am/article/24802",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-8-f7a1d360396f",
+    "grade": 8,
+    "subject": "Աշխարհագրություն",
+    "title": "Աշխարհագրություն 8",
+    "author": "Ա․ Հովսեփյան, Ռ․ Մարգարյան",
+    "publisher": "Մանմար",
+    "year": 2024,
+    "source": "https://lib.armedu.am/article/25102",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-8-7d06e4dbdc8a",
+    "grade": 8,
+    "subject": "Արվեստ",
+    "title": "Արվեստ 8",
+    "author": "Ա․ Հակոբյան, Գ․ Մելիքսեթյան, Ք․ Պողոսյան",
+    "publisher": "Անտարես",
+    "source": "https://dshh.am/am/digit_textbooks/?page=7",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-8-92e78920614d",
+    "grade": 8,
+    "subject": "Գերմաներեն",
+    "title": "Գերմաներեն 8",
+    "publisher": "Մասնակցային դպրոց",
+    "source": "https://dshh.am/am/digit_textbooks/?page=6",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-8-08b478f60f77",
+    "grade": 8,
+    "subject": "Գրականություն",
+    "title": "Գրականություն 8",
+    "author": "Ա․ Նիկողոսյան, Ա․ Վարդանյան",
+    "publisher": "Անտարես",
+    "source": "https://dshh.am/am/digit_textbooks/?page=7",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-8-e98c7a0a957b",
+    "grade": 8,
+    "subject": "Գրականություն",
+    "title": "Գրականություն 8",
+    "author": "Դ․ Գասպարյան",
+    "publisher": "Տիգրան Մեծ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=7",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-8-db5d53e2dc3d",
+    "grade": 8,
+    "subject": "Երաժշտություն",
+    "title": "Երաժշտություն 8",
+    "author": "Ա․ Ավանեսով, Տ․ Շախկուլյան",
+    "publisher": "Զանգակ",
+    "year": 2024,
+    "source": "https://lib.armedu.am/article/25104",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-8-40b19340c075",
+    "grade": 8,
+    "subject": "Երաժշտություն",
+    "title": "Երաժշտություն 8",
+    "author": "Ռ․ Եսայան",
+    "publisher": "Էդիթ Պրինտ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=6",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-8-d0fdaf33ccaf",
+    "grade": 8,
+    "subject": "Երկրաչափություն",
+    "title": "Երկրաչափություն 8",
+    "author": "Ս․ Հակոբյան, Ն․ Ղազարյան",
+    "publisher": "Զանգակ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=6",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-8-95c28662dbc6",
+    "grade": 8,
+    "subject": "Երկրաչափություն",
+    "title": "Երկրաչափություն 8",
+    "author": "Գ․ Աղեկյան",
+    "publisher": "Էդիթ Պրինտ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=6",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-8-59b640796fcd",
+    "grade": 8,
+    "subject": "Թվային գրագիտություն և համակարգչային գիտություն",
+    "title": "ԹԳՀԳ 8",
+    "author": "Գ․ Վելիջանյան, Ժ․ Ասլանյան",
+    "publisher": "Անտարես",
+    "year": 2025,
+    "source": "https://lib.armedu.am/article/29854",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-8-8bb3b5ebfcce",
+    "grade": 8,
+    "subject": "Կենսաբանություն",
+    "title": "Կենսաբանություն 8",
+    "author": "Ա․ Կարապետյան, Լ․ Հակոբյան, Գ․ Սևոյան, Ա․ Եսայան",
+    "publisher": "Աստղիկ Գրատուն",
+    "year": 2024,
+    "source": "https://lib.armedu.am/article/25247",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-8-fa2e64592602",
+    "grade": 8,
+    "subject": "Կենսաբանություն",
+    "title": "Կենսաբանություն 8",
+    "author": "Գ․ Միրզոյան, Ս․ Թանգամյան",
+    "publisher": "Տիգրան Մեծ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=6",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-8-028d2c885757",
+    "grade": 8,
+    "subject": "Կերպարվեստ",
+    "title": "Կերպարվեստ 8",
+    "author": "Ե․ Գյուլմիսարյան, Ա․ Հակոբյան",
+    "publisher": "Զանգակ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=6",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-8-45ec7d1219b2",
+    "grade": 8,
+    "subject": "Հայաստանի պատմություն",
+    "title": "Համաշխարհային պատմություն 8",
+    "author": "Ա․ Նազարյան, Ա․ Քոսյան, Ռ․ Ղազարյան",
+    "publisher": "Զանգակ",
+    "year": 2024,
+    "source": "https://lib.armedu.am/article/25112",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-8-fdd0ef47c661",
+    "grade": 8,
+    "subject": "Հայաստանի պատմություն",
+    "title": "Հայոց պատմություն 8",
+    "author": "Ս․ Հովհաննիսյան, Ա․ Խառատյան, Զ․ Հակոբյան",
+    "publisher": "Մասնակցային դպրոց",
+    "year": 2024,
+    "source": "https://lib.armedu.am/article/25113",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-8-3a91ccd01e8b",
+    "grade": 8,
+    "subject": "Հայոց լեզու",
+    "title": "Հայոց լեզու 8",
+    "author": "Փ․ Մեյթիխանյան",
+    "publisher": "Աստղիկ Գրատուն",
+    "source": "https://dshh.am/am/digit_textbooks/?page=6",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-8-0e1c535a7245",
+    "grade": 8,
+    "subject": "Հայոց լեզու",
+    "title": "Հայոց լեզու 8",
+    "author": "Հ․ Զաքարյան, Յ․ Ավետիսյան, Գ․ Մկրտչյան, Լ․ Գրիգորյան",
+    "publisher": "Զանգակ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=6",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-8-81f905dd239f",
+    "grade": 8,
+    "subject": "Հանրահաշիվ",
+    "title": "Հանրահաշիվ 8",
+    "author": "Հ․ Միքայելյան",
+    "publisher": "Էդիթ Պրինտ",
+    "year": 2024,
+    "source": "https://lib.armedu.am/article/25115",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-8-08490f50d8fb",
+    "grade": 8,
+    "subject": "Հանրահաշիվ",
+    "title": "Հանրահաշիվ 8",
+    "author": "Ս․ Գոգյան, Լ․ Մանասյան, Մ․ Մութաֆյան",
+    "publisher": "Քառակուսի",
+    "source": "https://lib.armedu.am/article/25114",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-8-a8bb026dec3d",
+    "grade": 8,
+    "subject": "Հասարակագիտություն",
+    "title": "Հասարակագիտություն 8",
+    "author": "Կ․ Հարությունյան, Տ․ Սիմոնյան, Հ․ Բարսեղյան",
+    "publisher": "Զանգակ",
+    "year": 2024,
+    "source": "https://lib.armedu.am/article/25117",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-8-cd3985e0c7a0",
+    "grade": 8,
+    "subject": "Հասարակագիտություն",
+    "title": "Հասարակագիտություն 8",
+    "author": "Դ․ Ստեփանյան, Դ․ Թումասյան, Հ․ Բայադյան, Վ․ Սողոմոնյան, Ս․ Տոնոյան",
+    "publisher": "Մասնակցային դպրոց",
+    "year": 2024,
+    "source": "https://lib.armedu.am/article/25116",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-8-ba9c370399fc",
+    "grade": 8,
+    "subject": "Նախնական զինվորական պատրաստություն",
+    "title": "Նախնական զինվորական պատրաստություն 8",
+    "author": "Ա․ Դալլաքյան, Ա․ Վիրաբյան, Հ․ Մաթևոսյան, Ս․ Հովհաննիսյան, Դ․ Թադևոսյան, Վ․ Հակոբյան",
+    "publisher": "Աստղիկ Գրատուն",
+    "source": "https://dshh.am/am/digit_textbooks/?page=7",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-8-0995bbc4d2b4",
+    "grade": 8,
+    "subject": "Ռուսաց լեզու",
+    "title": "Ռուսաց լեզու 8",
+    "author": "Տ․ Բաբայան, Ս․ Սամուելյան",
+    "publisher": "Մանմար",
+    "year": 2025,
+    "source": "https://lib.armedu.am/article/29784",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-8-2a10a10a891e",
+    "grade": 8,
+    "subject": "Քիմիա",
+    "title": "Քիմիա 8",
+    "author": "Ա․ Խաչատրյան, Գ․ Ներսիսյան",
+    "publisher": "Զանգակ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=7",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-8-49fc4935ce24",
+    "grade": 8,
+    "subject": "Քիմիա",
+    "title": "Քիմիա 8",
+    "author": "Ք․ Բդոյան, Զ․ Կարապետյան, Մ․ Գափոյան, հեղ. հրատ",
+    "publisher": "Ք․ Բդոյան",
+    "source": "https://dshh.am/am/digit_textbooks/?page=6",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-8-9cb878f595c3",
+    "grade": 8,
+    "subject": "Ֆիզիկա",
+    "title": "Ֆիզիկա 8",
+    "author": "Գ․ Մելիքյան, Ս․ Մաիլյան",
+    "publisher": "Էդիթ Պրինտ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=7",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-8-a5f0db628787",
+    "grade": 8,
+    "subject": "Ֆրանսերեն",
+    "title": "Ֆրանսերեն 8 Մաս 1",
+    "author": "Ն․ Սելիվանովա, Ե․ Բերեգովսկայա",
+    "publisher": "Անտարես",
+    "source": "https://dshh.am/am/digit_textbooks/?page=6",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-8-9072e780ce46",
+    "grade": 8,
+    "subject": "Ֆրանսերեն",
+    "title": "Ֆրանսերեն 8 Մաս 2",
+    "author": "Ն․ Սելիվանովա, Ե․ Բերեգովսկայա",
+    "publisher": "Անտարես",
+    "source": "https://dshh.am/am/digit_textbooks/?page=6",
+    "sourceKind": "catalog"
+  }
+]

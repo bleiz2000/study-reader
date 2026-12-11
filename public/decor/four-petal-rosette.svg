@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <path id="petal" d="M32 28C26 21 24 12 31 5c10 4 12 14 1 23Zm0-5 1-11"/>
+  </defs>
+  <g fill="none" stroke="#edf0ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <use href="#petal"/>
+    <use href="#petal" transform="rotate(90 32 32)"/>
+    <use href="#petal" transform="rotate(180 32 32)"/>
+    <use href="#petal" transform="rotate(270 32 32)"/>
+    <path d="m32 28 4 4-4 4-4-4Z"/>
+  </g>
+</svg>

@@ -1,0 +1,113 @@
+import { useEffect, useLayoutEffect, useState, type RefObject } from 'react';
+import type { PDFDocumentProxy } from 'pdfjs-dist';
+import { loadPdf } from '../adapters/pdf';
+import type { Translate } from '../i18n';
+import type { Profile } from '../storage';
+import { AnnotatedParagraph } from './AnnotatedParagraph';
+import { PdfCanvas } from './PdfCanvas';
+import { useContinuous } from './useContinuous';
+import type { Layout } from './ReaderFrame';
+import { Icon } from '../icons';
+
+export default function PdfPages({file, page, onPage, dark, lite, t, book, profile, update, target, textOpen, layout, documentRef}: {
+  target: {id: string}; book: string; profile: Profile; update: (patch: Partial<Profile>) => boolean;
+  file: string; page: number; onPage: (page: number, scrolling?: boolean) => void;
+  dark: boolean; lite: boolean; t: Translate; textOpen: boolean; layout: Layout; documentRef: RefObject<HTMLElement>;
+}) {
+  const [document, setDocument] = useState<PDFDocumentProxy>();
+  const [ratio, setRatio] = useState(.707);
+  const [loadFailed, setLoadFailed] = useState(false);
+  const [paintedPage, setPaintedPage] = useState<number>();
+  const [editedPage, setEditedPage] = useState<{from: number; value: string}>();
+  const [pageText, setPageText] = useState<{page:number; text:string}>();
+  const pageCount = document?.numPages ?? 0;
+  const current = Math.max(1, Math.min(page, pageCount));
+  const inputValue = editedPage?.from === current ? editedPage.value : String(current);
+  const pageChanged = inputValue !== String(current);
+  const previousCanvas = !textOpen && paintedPage !== undefined && paintedPage !== current ? paintedPage : undefined;
+  const continuous = layout === 'continuous' && !textOpen;
+  const {viewport, track} = useContinuous(continuous && pageCount > 0, current, next => onPage(next, true));
+
+  useEffect(() => {
+    let active = true;
+    const loading = loadPdf(file);
+    loading.promise.then(async loaded => {
+      const first = await loaded.getPage(1);
+      if (!active) return;
+      const size = first.getViewport({scale:1});
+      setRatio(size.width / size.height);
+      setDocument(loaded);
+    }).catch(() => {
+      if (active) setLoadFailed(true);
+    });
+    return () => {
+      active = false;
+      void loading.destroy().catch(() => {});
+    };
+  }, [file]);
+
+  useLayoutEffect(() => {
+    if (!continuous && viewport.current) viewport.current.scrollTop = 0;
+  }, [continuous, current, textOpen, viewport]);
+
+  useEffect(() => {
+    if (!textOpen || !document) return;
+    let active = true;
+    document.getPage(current).then(page => page.getTextContent()).then(content => {
+      const text = content.items.flatMap(item => 'str' in item ? [item.str] : []).join(' ').trim();
+      if (active) setPageText({page:current,text});
+    }).catch(() => { if (active) setPageText({page:current,text:''}); });
+    return () => { active = false; };
+  }, [current,document,textOpen]);
+
+  return <div className="pdf-pages">
+    <div ref={viewport} className="reader-viewport pdf-viewport" data-reading-scroll="" data-layout={layout} onScroll={track}>
+      {loadFailed ? <p className="error-text pdf-state" role="status">{t('pdfPageError')}</p> :
+        !document && <p className="muted pdf-state" role="status">{t('opening')}</p>}
+      {textOpen && document && pageText?.page !== current &&
+        <p className="pdf-text-pending text-document" data-preset={profile.preset} role="status">{t('opening')}</p>}
+      {textOpen && pageText?.page === current && <article ref={documentRef} className="text-document pdf-text"
+        data-preset={profile.preset} style={{fontSize:profile.size,lineHeight:profile.leading,maxWidth:profile.width+'ch'}}>
+        {pageText.text ? <AnnotatedParagraph key={current} target={target.id} text={pageText.text} section={current-1}
+          paragraph={0} {...{book,profile,update,t}} /> : <p>{t('noPageText')}</p>}
+      </article>}
+      {!textOpen && document && (continuous
+        ? Array.from({length:pageCount}, (_, i) => <PdfCanvas key={i + 1} {...{document,ratio,dark,lite,t}}
+            page={i + 1} lazy preset={profile.preset} />)
+        : <div className="pdf-page-stack">
+            {(previousCanvas === undefined ? [current] : [previousCanvas, current]).map(number =>
+              <div key={number} className="pdf-page-layer" data-pending={number === current && previousCanvas !== undefined}
+                aria-hidden={number !== current || undefined}>
+                <PdfCanvas {...{document,ratio,dark,lite,t}} page={number} lazy={false} preset={profile.preset}
+                  onSettled={number === current ? setPaintedPage : undefined} />
+              </div>)}
+          </div>)}
+    </div>
+    {pageCount > 0 && <form className="pdf-pagination reader-pagination" onSubmit={event => {
+      event.preventDefault();
+      const number = Number(new FormData(event.currentTarget).get('page'));
+      if (Number.isInteger(number) && number >= 1 && number <= pageCount) {
+        setEditedPage(undefined);
+        onPage(number);
+      }
+    }}>
+      <button type="button" className="icon-button" disabled={current === 1} aria-label={t('previousPdfPage')} title={t('previousPdfPage')}
+        onClick={() => { setEditedPage(undefined); onPage(current - 1); }}><Icon name="left" /></button>
+      <div className="pdf-page-entry">
+        <label className="reader-page-count">
+          <span>{t('pageNumberLabel')}</span>
+          <input name="page" type="number" inputMode="numeric" enterKeyHint="go" min="1" max={pageCount} required
+            value={inputValue} aria-label={t('pdfPageNumber')}
+            onChange={event => setEditedPage({from:current,value:event.target.value})} />
+          <span>{t('pageTotal', {count:pageCount})}</span>
+        </label>
+        <button className="button primary pdf-page-go" type="submit" disabled={!pageChanged}
+          aria-hidden={!pageChanged} data-visible={pageChanged}>
+          {t('goPage')}<Icon name="arrow" />
+        </button>
+      </div>
+      <button type="button" className="icon-button" disabled={current === pageCount} aria-label={t('nextPdfPage')} title={t('nextPdfPage')}
+        onClick={() => { setEditedPage(undefined); onPage(current + 1); }}><Icon name="right" /></button>
+    </form>}
+  </div>;
+}

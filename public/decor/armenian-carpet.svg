@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <defs>
+    <clipPath id="triangle">
+      <path d="M10 200 600 9v382Z"/>
+    </clipPath>
+    <path id="diamond" d="M0-36h6v6h6v6h6v6h6v6h6v6h6V6h-6v6h-6v6h-6v6h-6v6H6v6H-6v-6h-6v-6h-6v-6h-6v-6h-6V6h-6V-6h6v-6h6v-6h6v-6h6v-6h6v-6Z"/>
+    <g id="medallion">
+      <use href="#diamond" fill="none" stroke="#dce7ff" stroke-width="3"/>
+      <use href="#diamond" transform="scale(.72)" opacity=".35"/>
+      <use href="#diamond" transform="scale(.44)" opacity=".75"/>
+      <path d="M-4-12h8v8h8v8H4v8h-8V4h-8v-8h8Z"/>
+    </g>
+    <g id="rosette">
+      <path d="M0-25 6-18 5-8l-5 6-5-6-1-10ZM0 25l-6-7 1-10 5-6 5 6 1 10ZM-25 0l7-6 10 1 6 5-6 5-10 1ZM25 0l-7 6-10-1-6-5 6-5 10-1Z" opacity=".8"/>
+      <path d="m-18-18 10 4L0 0l-14-8Zm36 0-4 10L0 0l8-14Zm0 36-10-4L0 0l14 8Zm-36 0 4-10L0 0l-8 14Z" opacity=".5"/>
+      <path d="M0-5 5 0 0 5-5 0Z"/>
+    </g>
+    <path id="hook" d="m0 0 11-11 10 10-6 6-4-4 2-2" fill="none" stroke="#dce7ff" stroke-width="3" stroke-linejoin="miter"/>
+    <pattern id="border" width="26" height="14" patternUnits="userSpaceOnUse" fill="#dce7ff">
+      <path d="M11 0h4v4h4v6h-4v4h-4v-4H7V4h4Z"/>
+    </pattern>
+    <pattern id="field" width="78" height="64" patternUnits="userSpaceOnUse" fill="#dce7ff">
+      <use href="#diamond" transform="translate(24 29) scale(.21)" opacity=".48"/>
+      <use href="#diamond" transform="translate(60 50) scale(.11)" opacity=".3"/>
+    </pattern>
+    <g id="slanted-border">
+      <path d="M15 200 608 8m-553 191L608 20" fill="none" stroke="#dce7ff" stroke-width="2"/>
+      <path d="M58 7h560v14H58z" transform="translate(10 191) rotate(-18)" fill="url(#border)" opacity=".62"/>
+    </g>
+  </defs>
+  <g clip-path="url(#triangle)" fill="#dce7ff">
+    <path fill="url(#field)" d="M0 0h600v400H0z"/>
+    <use href="#slanted-border"/>
+    <use href="#slanted-border" transform="translate(0 400) scale(1 -1)"/>
+    <use href="#medallion" transform="translate(245 200) scale(1.48)"/>
+    <use href="#medallion" transform="translate(426 200) scale(1.2)"/>
+    <use href="#medallion" transform="translate(563 200) scale(.8)"/>
+    <use href="#rosette" transform="translate(141 200) scale(.68)"/>
+    <use href="#rosette" transform="translate(361 135) scale(1.1)"/>
+    <use href="#rosette" transform="translate(361 265) scale(1.1)"/>
+    <use href="#rosette" transform="translate(518 100) scale(1.2)"/>
+    <use href="#rosette" transform="translate(518 300) scale(1.2)"/>
+    <use href="#hook" transform="translate(312 201)"/>
+    <use href="#hook" transform="translate(374 201) scale(-1 1)"/>
+  </g>
+</svg>

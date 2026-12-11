@@ -1,0 +1,257 @@
+[
+  {
+    "id": "hy-3-5163122e704d",
+    "grade": 3,
+    "subject": "Անգլերեն",
+    "title": "Անգլերեն 3 (դասագիրք մաս1, մաս 2)",
+    "source": "https://lib.armedu.am/article/25072",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-3-028dca673364",
+    "grade": 3,
+    "subject": "Անգլերեն",
+    "title": "Անգլերեն 3 Մաս 1",
+    "author": "Ա. Ավետիսյան, Գ. Գասպարյան, Հ. Քաջբերունի, Է. Ռևազյան, Ք. Սողիկյան",
+    "publisher": "Մանմար",
+    "source": "https://dshh.am/am/digit_textbooks/?page=2",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-3-d6cffdb1f796",
+    "grade": 3,
+    "subject": "Անգլերեն",
+    "title": "Անգլերեն 3 Մաս 2",
+    "author": "Ա. Ավետիսյան, Գ. Գասպարյան, Հ. Քաջբերունի, Է. Ռևազյան, Ք. Սողիկյան",
+    "publisher": "Մանմար",
+    "source": "https://dshh.am/am/digit_textbooks/?page=2",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-3-41d8ffbe09cd",
+    "grade": 3,
+    "subject": "Գերմաներեն",
+    "title": "Գերմաներեն 3 Մաս 1",
+    "author": "ՀԿ",
+    "publisher": "Մասնակցային դպրոց",
+    "source": "https://dshh.am/am/digit_textbooks/?page=2",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-3-e23ac6bf01e1",
+    "grade": 3,
+    "subject": "Գերմաներեն",
+    "title": "Գերմաներեն 3 Մաս 2",
+    "author": "ՀԿ",
+    "publisher": "Մասնակցային դպրոց",
+    "year": 2024,
+    "source": "https://lib.armedu.am/article/24683",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-3-dc2e1096e4db",
+    "grade": 3,
+    "subject": "Ես և շրջակա աշխարհը",
+    "title": "Ես և շրջակա աշխարհը 3 Մաս 1",
+    "author": "Ն. Պողոսյան, Կ. Մարգարյան, ՀԿ",
+    "publisher": "Մասնակցային դպրոց",
+    "source": "https://dshh.am/am/digit_textbooks/?page=2",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-3-d5fafda2eb06",
+    "grade": 3,
+    "subject": "Ես և շրջակա աշխարհը",
+    "title": "Ես և շրջակա աշխարհը 3 Մաս 2",
+    "author": "Ն. Պողոսյան, Կ. Մարգարյան, ՀԿ",
+    "publisher": "Մասնակցային դպրոց",
+    "year": 2024,
+    "source": "https://lib.armedu.am/article/24691",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-3-540f201667dc",
+    "grade": 3,
+    "subject": "Երաժշտություն",
+    "title": "Երաժշտություն 3",
+    "author": "Ա. Գևորգյան, Ա. Բաղդասարյան, Գ. Մելիքսեթյան",
+    "publisher": "Արևիկ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=2",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-3-885dc2e980c1",
+    "grade": 3,
+    "subject": "Երաժշտություն",
+    "title": "Երաժշտություն 3",
+    "author": "Յ. Յուզբաշյան, Գ. Ֆրանգուլյան, Վ. Ավետիսյան",
+    "publisher": "Զանգակ",
+    "source": "https://lib.armedu.am/article/24682",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-3-085254722ba5",
+    "grade": 3,
+    "subject": "Թվային գրագիտություն և համակարգչային գիտություն",
+    "title": "Թվային գրագիտություն և համակարգչային գիտություն 3",
+    "author": "Ռ. Ստեփսնյան, Շ. Ամիրխանյան, Լ. Մատինյան",
+    "publisher": "Զանգակ",
+    "source": "https://lib.armedu.am/article/24684",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-3-914cbbf855c3",
+    "grade": 3,
+    "subject": "Կերպարվեստ",
+    "title": "Կերպարվեստ 3",
+    "author": "Մ. Պետրոսյան, Մ. Մանուկյան",
+    "publisher": "Զանգակ",
+    "source": "https://lib.armedu.am/article/24686",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-3-f63c166dba7f",
+    "grade": 3,
+    "subject": "Մաթեմատիկա",
+    "title": "Մաթեմատիկա 3 (դասագիրք․ մաս 1, մաս 2)",
+    "year": 2024,
+    "source": "https://lib.armedu.am/article/24799",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-3-68db3f6b4ccf",
+    "grade": 3,
+    "subject": "Մաթեմատիկա",
+    "title": "Մաթեմատիկա 3 Մաս 1",
+    "author": "Ս. Մկրտչյան",
+    "publisher": "Զանգակ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=2",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-3-6bde7c2db172",
+    "grade": 3,
+    "subject": "Մաթեմատիկա",
+    "title": "Մաթեմատիկա 3 Մաս 2",
+    "author": "Ս. Մկրտչյան",
+    "publisher": "Զանգակ",
+    "source": "https://lib.armedu.am/article/24680",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-3-d309d15f5bda",
+    "grade": 3,
+    "subject": "Մայրենի",
+    "title": "Մայրենի 3 (դասագիրք․ մաս 1, մաս 2)",
+    "year": 2024,
+    "source": "https://lib.armedu.am/article/24692",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-3-7e464a5c419e",
+    "grade": 3,
+    "subject": "Մայրենի",
+    "title": "Մայրենի 3, Մաս 1",
+    "author": "Վ. Ա. Սարգսյան, Ե․ Ջիլավյան, Ք․ Գալստյան, Հ․ Խաչատրյան, Ս․ Գրիգորյան, Ն․ Սարուխանյան, Հեղինակային հրատ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=2",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-3-92d1e9170d68",
+    "grade": 3,
+    "subject": "Մայրենի",
+    "title": "Մայրենի 3, Մաս 1",
+    "author": "Ա. Բալայան, Կ. Չիբուխչյան",
+    "publisher": "Զանգակ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=2",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-3-963bd0a268fe",
+    "grade": 3,
+    "subject": "Մայրենի",
+    "title": "Մայրենի 3, Մաս 2",
+    "author": "Վ. Ա. Սարգսյան, Ե․ Ջիլավյան, Ք․ Գալստյան, Հ․ Խաչատրյան, Ս․ Գրիգորյան, Ն․ Սարուխանյան, Հեղինակային հրատ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=2",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-3-b03d686d3a4b",
+    "grade": 3,
+    "subject": "Մայրենի",
+    "title": "Մայրենի 3, Մաս 2",
+    "author": "Ա. Բալայան, Կ. Չիբուխչյան",
+    "publisher": "Զանգակ",
+    "source": "https://lib.armedu.am/article/24681",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-3-1f7a47b00fca",
+    "grade": 3,
+    "subject": "Շախմատ",
+    "title": "Շախմատ 3",
+    "author": "Ն․ Մովսիսյան, Լ․ Մարտիրոսյան, Հայաստանի շախմատի ակադեմիա հիմնադրամ0",
+    "source": "https://dshh.am/am/digit_textbooks/?page=2",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-3-6c8be6bf0700",
+    "grade": 3,
+    "subject": "Շախմատ",
+    "title": "Շախմատ 3",
+    "author": "Մովսիսյան Ն., Մարտիրոսյան Լ",
+    "year": 2024,
+    "source": "https://lib.armedu.am/article/31473",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-3-cdd8ad7a7156",
+    "grade": 3,
+    "subject": "Ռուսաց լեզու",
+    "title": "Ռուսաց լեզու 3 Մաս 1",
+    "author": "Ռ. Շտոյան, Կ. Թամիրօղլյան",
+    "publisher": "Մանմար",
+    "source": "https://dshh.am/am/digit_textbooks/?page=2",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-3-6862fb9ea752",
+    "grade": 3,
+    "subject": "Ռուսաց լեզու",
+    "title": "Ռուսաց լեզու 3 Մաս 2",
+    "author": "Ռ. Շտոյան, Կ. Թամիրօղլյան",
+    "publisher": "Մանմար",
+    "source": "https://dshh.am/am/digit_textbooks/?page=2",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-3-9e536306c9f3",
+    "grade": 3,
+    "subject": "Տեխնոլոգիա",
+    "title": "Տեխնոլոգիա 3",
+    "author": "Ժ Ավետիսյան",
+    "publisher": "Էդիթ Պրինտ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=2",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-3-f64241afb8b9",
+    "grade": 3,
+    "subject": "Տեխնոլոգիա",
+    "title": "Տեխնոլոգիա 3",
+    "author": "Ս. Հովսեփյան, Ա. Հարությունյան, Մ. Աղաջանյան, Լ. Վերդյան",
+    "publisher": "Տիգրան Մեծ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=2",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-3-fd8479c4adf7",
+    "grade": 3,
+    "subject": "Ֆրանսերեն",
+    "title": "Ֆրանսերեն 3",
+    "author": "Մ. Հարությունյան",
+    "publisher": "Զանգակ",
+    "source": "https://lib.armedu.am/article/25076",
+    "sourceKind": "book"
+  }
+]

@@ -1,0 +1,337 @@
+[
+  {
+    "id": "hy-7-ab4e20cbe296",
+    "grade": 7,
+    "subject": "Անգլերեն",
+    "title": "Անգլերեն 7",
+    "author": "Լ․ Գրիգորյան",
+    "publisher": "Զանգակ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=5",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-7-22698d54b91f",
+    "grade": 7,
+    "subject": "Աշխարհագրություն",
+    "title": "Աշխարհագրություն 7",
+    "author": "Թ․ Վարդանյան, Ա․ Պոտոսյան, Վ. Ասատրյան, Լ. Հակոբյան",
+    "publisher": "Աստղիկ Գրատուն",
+    "source": "https://dshh.am/am/digit_textbooks/?page=5",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-7-49958ff9a237",
+    "grade": 7,
+    "subject": "Արվեստ",
+    "title": "Արվեստ 7",
+    "author": "Տ․ Շախկուլյան, Ա․ Հակոբյան, Ա․ Ասլիբեկյան, Ս․ Գալստյան",
+    "publisher": "Զանգակ",
+    "year": 2024,
+    "source": "https://lib.armedu.am/article/25098",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-7-cf93369ce28f",
+    "grade": 7,
+    "subject": "Գերմաներեն",
+    "title": "Գերմաներեն 7",
+    "author": "Մ․ Մաթևոսյան, Ս․ Հայթյան",
+    "publisher": "Արևիկ",
+    "year": 2024,
+    "source": "https://lib.armedu.am/article/24741",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-7-966846013280",
+    "grade": 7,
+    "subject": "Գերմաներեն",
+    "title": "Գերմաներեն 7",
+    "author": "Հայաստան",
+    "publisher": "Մասնակցային դպրոց",
+    "year": 2024,
+    "source": "https://lib.armedu.am/article/24755",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-7-d79e0b6e112d",
+    "grade": 7,
+    "subject": "Գրականություն",
+    "title": "Գրականություն 7",
+    "author": "Ա․ Նիկողոսյան, Ա․ Վարդանյան",
+    "publisher": "Անտարես",
+    "source": "https://dshh.am/am/digit_textbooks/?page=5",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-7-c82f95560717",
+    "grade": 7,
+    "subject": "Գրականություն",
+    "title": "Գրականություն» 7-րդ դասարանի դասագիրք",
+    "source": "https://lib.armedu.am/article/23930",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-7-6d182f3013cc",
+    "grade": 7,
+    "subject": "Երաժշտություն",
+    "title": "Երաժշտություն 7",
+    "author": "Տ․ Շախկուլյան",
+    "publisher": "Զանգակ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=5",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-7-d84109c7c89e",
+    "grade": 7,
+    "subject": "Երկրաչափություն",
+    "title": "Երկրաչափություն 7",
+    "author": "Ս․ Հարությունյան",
+    "publisher": "Աստղիկ Գրատուն",
+    "source": "https://dshh.am/am/digit_textbooks/?page=5",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-7-6c8fb4142ccd",
+    "grade": 7,
+    "subject": "Երկրաչափություն",
+    "title": "Երկրաչափություն 7",
+    "author": "Գ․ Աղեկյան",
+    "publisher": "Էդիթ Պրինտ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=5",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-7-6871ce838936",
+    "grade": 7,
+    "subject": "Թվային գրագիտություն և համակարգչային գիտություն",
+    "title": "ԹԳՀԳ 7",
+    "author": "Գ․ Վելիջանյան, Ժ․ Ասլանյան",
+    "publisher": "Անտարես",
+    "year": 2025,
+    "source": "https://lib.armedu.am/article/29662",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-7-19def193ea9a",
+    "grade": 7,
+    "subject": "Թվային գրագիտություն և համակարգչային գիտություն",
+    "title": "ԹԳՀԳ 7",
+    "author": "Ռ․ Թոփչյան, Ա․ Մելքոնյան",
+    "publisher": "Շանթ Քոմփյու",
+    "source": "https://dshh.am/am/digit_textbooks/?page=6",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-7-11169df63efe",
+    "grade": 7,
+    "subject": "Թվային գրագիտություն և համակարգչային գիտություն",
+    "title": "Թվային գրագիտություն և համակարգչային գիտություն 7",
+    "source": "https://lib.armedu.am/article/29659",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-7-d3a085e0bcb8",
+    "grade": 7,
+    "subject": "Կենսաբանություն",
+    "title": "Կենսաբանություն 7",
+    "author": "Ա․ Կիրակոսյան, Ե․ Սողոյան, Հ․ Աբրահամյան",
+    "publisher": "Անտարես",
+    "source": "https://lib.armedu.am/article/15449",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-7-ee038db0203c",
+    "grade": 7,
+    "subject": "Կենսաբանություն",
+    "title": "Կենսաբանություն 7",
+    "author": "Ա․ Եսայան, Ս․ Պիպոյան, Լ․ Հակոբյան",
+    "publisher": "Աստղիկ Գրատուն",
+    "source": "https://dshh.am/am/digit_textbooks/?page=6",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-7-d0cfe6fc9b8e",
+    "grade": 7,
+    "subject": "Կենսաբանություն",
+    "title": "Կենսաբանություն» 7-րդ դասարանի դասագիրք",
+    "source": "https://lib.armedu.am/article/23931",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-7-917f6db686da",
+    "grade": 7,
+    "subject": "Կերպարվեստ",
+    "title": "Կերպարվեստ 7",
+    "author": "Լ․ Ղազարյան, Մ․ Սարիբեկյան, Ա․ Անանայան",
+    "publisher": "Զանգակ",
+    "year": 2024,
+    "source": "https://lib.armedu.am/article/24740",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-7-0284b43a175a",
+    "grade": 7,
+    "subject": "Հայաստանի պատմություն",
+    "title": "Համաշխարհային պատմություն 7",
+    "author": "Ա․ Քոսյան, Ա․ Նազարյան, Ռ․ Ղազարյան, Գ․ Մարգարյան",
+    "publisher": "Զանգակ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=6",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-7-0bb579775b0d",
+    "grade": 7,
+    "subject": "Հայաստանի պատմություն",
+    "title": "Համաշխարհային պատմություն 7",
+    "author": "Ա․ Խաչիկյան, Գ․ Հովակիմյան",
+    "publisher": "Էդիթ Պրինտ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=5",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-7-a665a3d68c2e",
+    "grade": 7,
+    "subject": "Հայաստանի պատմություն",
+    "title": "Հայոց պատմություն 7",
+    "author": "Ս․ Հովհաննիսյան",
+    "publisher": "Մասնակցային դպրոց",
+    "source": "https://dshh.am/am/digit_textbooks/?page=5",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-7-f7971d140b30",
+    "grade": 7,
+    "subject": "Հայոց լեզու",
+    "title": "Հայոց լեզու 7",
+    "author": "Փ․ Մեյթիխանյան",
+    "publisher": "Աստղիկ Գրատուն",
+    "source": "https://dshh.am/am/digit_textbooks/?page=5",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-7-a2b01659d34f",
+    "grade": 7,
+    "subject": "Հայոց լեզու",
+    "title": "Հայոց լեզու 7",
+    "author": "Հ․ Զաքարյան, Յ․ Ավետիսյան, Գ․ Մկրտչյան, Լ․ Գրիգորյան",
+    "publisher": "Զանգակ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=5",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-7-8d5b4ba2b84b",
+    "grade": 7,
+    "subject": "Հանրահաշիվ",
+    "title": "Հանրահաշիվ 7",
+    "author": "Հ․ Միքայելյան",
+    "publisher": "Էդիթ Պրինտ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=5",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-7-742a97c4035d",
+    "grade": 7,
+    "subject": "Հանրահաշիվ",
+    "title": "Հանրահաշիվ 7",
+    "author": "Ս․ Գոգյան, Վ․ Դիլանյան",
+    "publisher": "Մասնակցային դպրոց",
+    "source": "https://dshh.am/am/digit_textbooks/?page=5",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-7-20abcaac9232",
+    "grade": 7,
+    "subject": "Հասարակագիտություն",
+    "title": "Հասարակագիտություն 7",
+    "author": "Կ․ Հարությունյան, Հ․ Բարսեղյան, Ն․ Գալստյան, Ա․ Մանուչարյան, Տ․ Սիմոնյան",
+    "publisher": "Զանգակ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=6",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-7-55e9c353ad0c",
+    "grade": 7,
+    "subject": "Հասարակագիտություն",
+    "title": "Հասարակագիտություն 7",
+    "author": "Հ․ Բայադյան, Դ․ Ստեփանյան, Վ․ Սողոմոնյան",
+    "publisher": "Մասնակցային դպրոց",
+    "source": "https://dshh.am/am/digit_textbooks/?page=6",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-7-545bef39e142",
+    "grade": 7,
+    "subject": "Հասարակագիտություն",
+    "title": "Հասարակագիտություն» (7–րդ դասարան)",
+    "source": "https://lib.armedu.am/article/15338",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-7-75544dcaf7cb",
+    "grade": 7,
+    "subject": "Ռուսաց լեզու",
+    "title": "Ռուսաց լեզու 7",
+    "author": "Տ․ Բաբայան, Մ. Եղիազարյան",
+    "publisher": "Մանմար",
+    "source": "https://dshh.am/am/digit_textbooks/?page=6",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-7-674a869af073",
+    "grade": 7,
+    "subject": "Քիմիա",
+    "title": "Քիմիա 7",
+    "author": "Ա․ Խաչատրյան, Գ․ Ներսիսյան",
+    "publisher": "Զանգակ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=6",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-7-f2e920a8c37c",
+    "grade": 7,
+    "subject": "Քիմիա",
+    "title": "Քիմիա 7",
+    "author": "Ք․ Բդոյան, Զ․ Կարապետյան, Մ․ Գափոյան, հեղ. հրատ",
+    "publisher": "Ք․ Բդոյան",
+    "source": "https://dshh.am/am/digit_textbooks/?page=6",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-7-93cb605b0be1",
+    "grade": 7,
+    "subject": "Քիմիա",
+    "title": "Քիմիա» (7-րդ դասարան)",
+    "source": "https://lib.armedu.am/article/15344",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-7-19fe79ce3bc6",
+    "grade": 7,
+    "subject": "Ֆիզիկա",
+    "title": "Ֆիզիկա 7",
+    "author": "Գ․ Մելիքյան, Ս. Մաիլյան",
+    "publisher": "Էդիթ Պրինտ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=5",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-7-848f93e893d5",
+    "grade": 7,
+    "subject": "Ֆրանսերեն",
+    "title": "Ֆրանսերեն 7 Մաս 1",
+    "author": "Ն․ Սելիվանովա, Ե․ Բերեգովսկայա",
+    "publisher": "Անտարես",
+    "source": "https://dshh.am/am/digit_textbooks/?page=5",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-7-ba68efc297d7",
+    "grade": 7,
+    "subject": "Ֆրանսերեն",
+    "title": "Ֆրանսերեն 7 Մաս 2",
+    "author": "Ն․ Սելիվանովա, Ե․ Բերեգովսկայա",
+    "publisher": "Անտարես",
+    "source": "https://dshh.am/am/digit_textbooks/?page=5",
+    "sourceKind": "catalog"
+  }
+]

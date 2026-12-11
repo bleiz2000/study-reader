@@ -1,0 +1,214 @@
+[
+  {
+    "id": "hy-6-c4702be57e56",
+    "grade": 6,
+    "subject": "Անգլերեն",
+    "title": "Անգլերեն 6",
+    "author": "Ժ․ Թահմազյան, Ք․ Տոնոյան, Ա․ Առաքելյան",
+    "publisher": "Հայաստանի մանուկներ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=4",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-6-2e2495dc33d7",
+    "grade": 6,
+    "subject": "Անգլերեն",
+    "title": "Անգլերեն 6",
+    "author": "Մ․ Ամիրաղյան, Կ․ Պողոսյան, Ք․ Տոնոյան, Գ․ Վարդանյան",
+    "publisher": "Մարի",
+    "source": "https://dshh.am/am/digit_textbooks/?page=4",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-6-217b01206467",
+    "grade": 6,
+    "subject": "Բնություն",
+    "title": "Բնություն 6",
+    "author": "Է․ Ղազարյան, Գ․ Մելիքյան, Թ․ Վարդանյան, Լ․ Հակոբյան",
+    "publisher": "Աստղիկ Գրատուն",
+    "source": "https://dshh.am/am/digit_textbooks/?page=5",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-6-e6799ba97eb3",
+    "grade": 6,
+    "subject": "Բնություն",
+    "title": "Բնություն 6",
+    "author": "Ս․ Գալոյան, Տ․ Թանգամյան, Տ․ Բաբայան, Հ․ Հարությունյան",
+    "publisher": "Էդիթ Պրինտ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=5",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-6-ab546d022fb2",
+    "grade": 6,
+    "subject": "Գերմաներեն",
+    "title": "Գերմաներեն 6",
+    "author": "Ա․Կիրակոսյան, Ե․ Սողոյան, Հ․ Աբրահամյան",
+    "publisher": "Անտարես",
+    "source": "https://lib.armedu.am/article/24674",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-6-a21434bf38ff",
+    "grade": 6,
+    "subject": "Գերմաներեն",
+    "title": "Գերմաներեն 6",
+    "author": "Կ․ Հովհաննիսյան, Լ․ Սաֆարյան, Ա․ Թառլոյան",
+    "publisher": "Զանգակ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=5",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-6-fd84d1027aa5",
+    "grade": 6,
+    "subject": "Գերմաներեն",
+    "title": "Գերմաներեն 6",
+    "publisher": "Մասնակցային դպրոց",
+    "source": "https://dshh.am/am/digit_textbooks/?page=5",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-6-30b8845ec606",
+    "grade": 6,
+    "subject": "Երաժշտություն",
+    "title": "Երաժշտություն 6",
+    "author": "Ա․ Գևորգյան, Ա. Բաղդասարյան, Գ. Մելիքսեթյան",
+    "publisher": "Արևիկ",
+    "year": 2024,
+    "source": "https://lib.armedu.am/article/25081",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-6-42a0c042fa35",
+    "grade": 6,
+    "subject": "Երաժշտություն",
+    "title": "Երաժշտություն 6",
+    "author": "Տ․ Շախկուլյան, Ա․ Ավանեսով",
+    "publisher": "Զանգակ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=5",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-6-54416f026fc6",
+    "grade": 6,
+    "subject": "Երաժշտություն",
+    "title": "Երաժշտություն 6",
+    "author": "Հայաստան",
+    "publisher": "Մասնակցային դպրոց",
+    "year": 2024,
+    "source": "https://lib.armedu.am/article/25084",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-6-95f715e7e43b",
+    "grade": 6,
+    "subject": "Թվային գրագիտություն և համակարգչային գիտություն",
+    "title": "Թվային գրագիտություն և համակարգչային գիտություն 6",
+    "author": "Հ․ Այվազյան, Գ․ Վելիջանյան",
+    "publisher": "Անտարես",
+    "source": "https://dshh.am/am/digit_textbooks/?page=4",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-6-79f5dd08d0e7",
+    "grade": 6,
+    "subject": "Իմ հայրենիքն ու աշխարհը",
+    "title": "Իմ հայրենիքն ու աշխարհը 6",
+    "author": "Ա․ Աթայան, հեղ. հրատ",
+    "publisher": "Արա Աթայան",
+    "source": "https://dshh.am/am/digit_textbooks/?page=5",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-6-7e572ba86b75",
+    "grade": 6,
+    "subject": "Իմ հայրենիքն ու աշխարհը",
+    "title": "Իմ հայրենիքն ու աշխարհը 6",
+    "publisher": "Զանգակ",
+    "year": 2024,
+    "source": "https://lib.armedu.am/article/25085",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-6-b9388272e0d3",
+    "grade": 6,
+    "subject": "Կերպարվեստ",
+    "title": "Կերպարվեստ 6",
+    "author": "Մ․ Սարիբեկյան, Լ․ Ղազարյան",
+    "publisher": "Զանգակ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=5",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-6-4f027b9e5c7f",
+    "grade": 6,
+    "subject": "Մաթեմատիկա",
+    "title": "Մաթեմատիկա 6",
+    "author": "Է․ Այվազյան, Ս․ Աբաջյան",
+    "publisher": "Զանգակ",
+    "year": 2024,
+    "source": "https://lib.armedu.am/article/24752",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-6-79abb800ff22",
+    "grade": 6,
+    "subject": "Մաթեմատիկա",
+    "title": "Մաթեմատիկա 6",
+    "author": "Ս․ Գոգյան, Վ․ Բադալյան, Ա․ Առաքելյան",
+    "publisher": "Քառակուսի",
+    "source": "https://dshh.am/am/digit_textbooks/?page=5",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-6-8ba08b351006",
+    "grade": 6,
+    "subject": "Մայրենի",
+    "title": "Մայրենի 6",
+    "author": "Ն․ Տողանյան, Լ․ Գալստյան, Մ․ Սեփոյան",
+    "publisher": "Մանմար",
+    "source": "https://dshh.am/am/digit_textbooks/?page=5",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-6-4d1106c74f85",
+    "grade": 6,
+    "subject": "Ռուսաց լեզու",
+    "title": "Ռուսաց լեզու 6",
+    "author": "Տ․ Բաբայան, Մ. Եղիազարյան",
+    "publisher": "Մանմար",
+    "source": "https://dshh.am/am/digit_textbooks/?page=5",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-6-4a1fb0e74f9f",
+    "grade": 6,
+    "subject": "Տեխնոլոգիա",
+    "title": "Տեխնոլոգիա 6",
+    "author": "Ա․ Հարությունյան, Ս․ Հովսեփյան, Մ․ Աղաջանյան, Լ․ Վերդյան",
+    "publisher": "Տիգրան Մեծ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=5",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-6-127d33243408",
+    "grade": 6,
+    "subject": "Ֆրանսերեն",
+    "title": "Ֆրանսերեն 6 Մաս 1",
+    "author": "Ն․ Սելիվանովա, Ա. Շաշուրինա",
+    "publisher": "Անտարես",
+    "source": "https://dshh.am/am/digit_textbooks/?page=4",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-6-9877b355db45",
+    "grade": 6,
+    "subject": "Ֆրանսերեն",
+    "title": "Ֆրանսերեն 6 Մաս 2",
+    "author": "Ն․ Սելիվանովա, Ա. Շաշուրինա",
+    "publisher": "Անտարես",
+    "source": "https://dshh.am/am/digit_textbooks/?page=4",
+    "sourceKind": "catalog"
+  }
+]

@@ -1,0 +1,304 @@
+[
+  {
+    "id": "hy-10-51d5bb018a82",
+    "grade": 10,
+    "subject": "Անգլերեն",
+    "title": "Անգլերեն 10 (հիմնական և նպատակային ծրագրերի համար)",
+    "author": "Լ․ Գրիգորյան",
+    "publisher": "Զանգակ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=8",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-10-be6f954bf0e0",
+    "grade": 10,
+    "subject": "Աշխարհագրություն",
+    "title": "Աշխարհագրություն 10",
+    "author": "Ա․ Խաչատրյան, Յու․ Մուրադյան",
+    "publisher": "Էդիթ Պրինտ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=8",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-10-15d713b5fd4a",
+    "grade": 10,
+    "subject": "Արվեստ",
+    "title": "Արվեստ 10",
+    "author": "Ա․ Ավանեսով, Ե․ Գյուլմիսարյան, Ա․ Ասլիբեկյան, Տ․ Շախկուլյան, Ա․ Հակոբյան",
+    "publisher": "Զանգակ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=9",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-10-1cc5be4db3d9",
+    "grade": 10,
+    "subject": "Բնագիտություն",
+    "title": "Բնագիտություն 10",
+    "author": "Ս․ Գալոյան, Գ․ Մելիքյան, Հ․ Հարությունյան, Կ․ Ավետիսյան, Տ․ Թանգամյան",
+    "publisher": "Էդիթ Պրինտ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=9",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-10-e376cf011971",
+    "grade": 10,
+    "subject": "Գերմաներեն",
+    "title": "Գերմաներեն 10",
+    "author": "Կ․ Հովհաննիսյան, Լ․ Սաֆարյան, Ա․ Թառլոյան",
+    "publisher": "Զանգակ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=9",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-10-8fd156ca0d4b",
+    "grade": 10,
+    "subject": "Երաժշտություն",
+    "title": "Երաժշտություն 10",
+    "author": "Ա․ Ավանեսով, Տ․ Շախկուլյան",
+    "publisher": "Զանգակ",
+    "year": 2023,
+    "source": "https://lib.armedu.am/article/25134",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-10-c0895113adf1",
+    "grade": 10,
+    "subject": "Երաժշտություն",
+    "title": "Երաժշտություն 10",
+    "author": "Ռ․ Եսայան",
+    "publisher": "Էդիթ Պրինտ",
+    "year": 2023,
+    "source": "https://lib.armedu.am/article/25135",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-10-55cff88ff05e",
+    "grade": 10,
+    "subject": "Երկրաչափություն",
+    "title": "Երկրաչափություն 10 (հենքային ծրագրերի համար)",
+    "author": "Գ. Աղեկյան",
+    "publisher": "Էդիթ Պրինտ",
+    "year": 2023,
+    "source": "https://lib.armedu.am/article/25137",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-10-f0d447224425",
+    "grade": 10,
+    "subject": "Երկրաչափություն",
+    "title": "Երկրաչափություն 10 (հիմնական և նպատակային ծրագրերի համար)",
+    "author": "Ս. Հակոբյան",
+    "publisher": "Զանգակ",
+    "year": 2023,
+    "source": "https://lib.armedu.am/article/25136",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-10-31c704785984",
+    "grade": 10,
+    "subject": "Թվային գրագիտություն և համակարգչային գիտություն",
+    "title": "Թվային գրագիտություն և համակարգչային գիտություն 10",
+    "author": "Ռ․ Ստեփանյան, Ա․ Թորոսյան, Ս․ Մարտիրոսյան, Շ․ Ամիրխանյան, Լ․ Մատինյան",
+    "publisher": "Զանգակ",
+    "year": 2024,
+    "source": "https://lib.armedu.am/article/25138",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-10-937408676660",
+    "grade": 10,
+    "subject": "Կենսաբանություն",
+    "title": "Կենսաբանություն 10 (ավագ դպրոցի հումանիտար հոսքի համար)",
+    "author": "Է. Գևորգյան, Ֆ. Դանիելյան, Ա. Եսայան, Գ. Սևոյան",
+    "publisher": "Աստղիկ Գրատուն",
+    "source": "https://dshh.am/am/digit_textbooks/?page=8",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-10-6bb519c91b42",
+    "grade": 10,
+    "subject": "Կերպարվեստ",
+    "title": "Կերպարվեստ 10",
+    "author": "Ե․ Գյուլմիսարյան",
+    "publisher": "Զանգակ",
+    "year": 2023,
+    "source": "https://lib.armedu.am/article/25139",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-10-17fc251a21e9",
+    "grade": 10,
+    "subject": "Հայ գրականություն",
+    "title": "Հայ գրականություն 10",
+    "author": "Ա. Մակարյան, Թ. Թովմասյան",
+    "publisher": "Էդիթ Պրինտ",
+    "year": 2023,
+    "source": "https://lib.armedu.am/article/25155",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-10-51c57ae0cd4c",
+    "grade": 10,
+    "subject": "Հայաստանի պատմություն",
+    "title": "Համաշխարհային պատմություն 10",
+    "author": "Ա․ Քոսյան, Ա․ Նազարյան, Ռ․ Ղազարյան",
+    "publisher": "Զանգակ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=9",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-10-576f31c33bf1",
+    "grade": 10,
+    "subject": "Հայաստանի պատմություն",
+    "title": "Համաշխարհային պատմություն 10",
+    "author": "Ա․Քոսյան, Ա․Նազարյան, Ռ․Ղազարյան, Եր",
+    "publisher": "Զանգակ",
+    "year": 2024,
+    "source": "https://lib.armedu.am/article/25140",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-10-2286a4ac71bd",
+    "grade": 10,
+    "subject": "Հայաստանի պատմություն",
+    "title": "Հայոց պատմություն 10 (ընդհանուր և բնագիտամաթեմատիկական հոսքեր)",
+    "author": "Ա․ Մելքոնյան , Հ. Ավետիսյան, Ա. Մովսիսյան, Պ. Հովհաննիսյան, Է. Դանիելյան, Վ. Բարխուդարյան, Գ. Հարությունյան, Պ. Չոբանյան",
+    "publisher": "Զանգակ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=8",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-10-620542e88217",
+    "grade": 10,
+    "subject": "Հայաստանի պատմություն",
+    "title": "Հայոց պատմություն 10 (հումանիտար հոսք)",
+    "author": "Ա․ Մելքոնյան , Հ. Ավետիսյան, Ա. Մովսիսյան, Պ. Հովհաննիսյան, Է. Դանիելյան",
+    "publisher": "Զանգակ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=8",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-10-8ad2ec2dbe5d",
+    "grade": 10,
+    "subject": "Հայոց լեզու",
+    "title": "Հայոց լեզու 10",
+    "author": "Փ․ Մեյթիխանյան",
+    "publisher": "Աստղիկ Գրատուն",
+    "source": "https://dshh.am/am/digit_textbooks/?page=9",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-10-5e4a125c95df",
+    "grade": 10,
+    "subject": "Հայոց լեզու",
+    "title": "Հայոց լեզու 10",
+    "author": "Հ․ Զաքարյան, Յու․ Ավետիսյան, Գ․ Մկրտչյան, Լ․ Գրիգորյան",
+    "publisher": "Զանգակ",
+    "year": 2024,
+    "source": "https://lib.armedu.am/article/25158",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-10-6e30adaec172",
+    "grade": 10,
+    "subject": "Հանրահաշիվ",
+    "title": "Հանրահաշիվ և մաթեմատիկական անալիզի տարրեր 10",
+    "author": "Կ. Առաքելյան",
+    "publisher": "Էդիթ Պրինտ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=8",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-10-d18f2fd4e654",
+    "grade": 10,
+    "subject": "Հասարակագիտություն",
+    "title": "Հասարակագիտություն 10 (նպատակային ծրագրի համար)",
+    "author": "Կ․ Հարությունյան, Հ․ Բարսեղյան, Ն․ Գալստյան, Ա․ Մանուչարյան",
+    "publisher": "Զանգակ",
+    "year": 2023,
+    "source": "https://lib.armedu.am/article/25161",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-10-419f4c637abb",
+    "grade": 10,
+    "subject": "Մաթեմատիկա",
+    "title": "Կենսաբանություն 10 (բնագիտամաթեմատիկական և ընդհանուր հոսքերի համար)",
+    "author": "Է. Գևորգյան, Ֆ. Դանիելյան, Ա. Եսայան, Գ. Սևոյան",
+    "publisher": "Աստղիկ Գրատուն",
+    "source": "https://dshh.am/am/digit_textbooks/?page=8",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-10-6e0e54df87b2",
+    "grade": 10,
+    "subject": "Մաթեմատիկա",
+    "title": "Քիմիա 10 (ավագ դպրոցի ընդհանուր և բնագիտամաթեմատիկական հոսքեր)",
+    "author": "Ա. Խաչատրյան, Լ. Սահակյան",
+    "publisher": "Զանգակ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=8",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-10-179a8a1af58d",
+    "grade": 10,
+    "subject": "Նախնական զինվորական պատրաստություն",
+    "title": "Նախնական զինվորական պատրաստություն 10",
+    "author": "Ա.Դալլաքյան, Խ. Խաչատրյան և ուրիշներ",
+    "year": 2024,
+    "source": "https://lib.armedu.am/article/26702",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-10-ffd80315f215",
+    "grade": 10,
+    "subject": "Նախնական զինվորական պատրաստություն",
+    "title": "Նախնական զինվորական պատրաստություն 10",
+    "author": "Ա․ (Խոջայան) Դալլաքյան, Խ. Խաչատրյան, Հ․ Մաթևոսյան, Դ․ Թադևոսյան, Ա․ Վիրաբյան, Ս․ Հովհաննիսյան, Վ․ Հակոբյան",
+    "publisher": "Աստղիկ Գրատուն",
+    "year": 2024,
+    "source": "https://lib.armedu.am/article/25162",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-10-9cb3c270660f",
+    "grade": 10,
+    "subject": "Ռուսաց լեզու",
+    "title": "Ռուսաց լեզու 10",
+    "author": "Կ․ Դավթյան, Կ․ Սարգսյան, Կ․ Թամիրօղլյան",
+    "publisher": "Մանմար",
+    "source": "https://dshh.am/am/digit_textbooks/?page=9",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-10-1c08d0e43d47",
+    "grade": 10,
+    "subject": "Քիմիա",
+    "title": "Քիմիա 10 (հումանիտար հոսքի համար)",
+    "author": "Լ. Սահակյան",
+    "publisher": "Անտարես",
+    "source": "https://dshh.am/am/digit_textbooks/?page=8",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-10-3aa6c65a1425",
+    "grade": 10,
+    "subject": "Ֆիզիկա",
+    "title": "Ֆիզիկա 10",
+    "author": "Գ․ Մելիքյան, Ս․ Մաիլյան",
+    "publisher": "Էդիթ Պրինտ",
+    "year": 2023,
+    "source": "https://lib.armedu.am/article/25156",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-10-5909fc8ee9eb",
+    "grade": 10,
+    "subject": "Ֆրանսերեն",
+    "title": "Ֆրանսերեն 10",
+    "author": "Վ. Ստեփանյան, Դ. Ղազարյան, Ա. Եղիազարյան",
+    "publisher": "Մանմար",
+    "source": "https://dshh.am/am/digit_textbooks/?page=8",
+    "sourceKind": "catalog"
+  }
+]

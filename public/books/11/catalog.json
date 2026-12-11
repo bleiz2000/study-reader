@@ -1,0 +1,204 @@
+[
+  {
+    "id": "hy-11-654089b93b30",
+    "grade": 11,
+    "subject": "Անգլերեն",
+    "title": "Անգլերեն 11",
+    "author": "Ք․ Տոնոյան, Ա․ Առաքելյան",
+    "publisher": "Հայաստանի մանուկներ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=9",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-11-9cf56ab67d45",
+    "grade": 11,
+    "subject": "Անգլերեն",
+    "title": "Անգլերեն 11",
+    "author": "Օ․ Ավետիսյան, Կ․ Պողոսյան, Ա․ Երկնափեշյան",
+    "publisher": "ՄԱՐԻ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=9",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-11-7506fb658de2",
+    "grade": 11,
+    "subject": "Արվեստ",
+    "title": "Արվեստ 11",
+    "author": "Ե․ Գյուլմիսարյան, Ա․ Ասլիբեկյան, Ա․ Ավանեսով, Ս․ Գալստյան, Ա․ Հակոբյան",
+    "publisher": "Զանգակ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=9",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-11-eed231cc0efd",
+    "grade": 11,
+    "subject": "Գերմաներեն",
+    "title": "Գերմաներեն 11",
+    "publisher": "Մասնակցային դպրոց",
+    "source": "https://dshh.am/am/digit_textbooks/?page=9",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-11-91cc0fa4a0ef",
+    "grade": 11,
+    "subject": "Երաժշտություն",
+    "title": "Երաժշտություն 11",
+    "author": "Տ․ Շախկուլյան",
+    "publisher": "Զանգակ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=9",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-11-897b4a0a5bb6",
+    "grade": 11,
+    "subject": "Թվային գրագիտություն և համակարգչային գիտություն",
+    "title": "ԹԳՀԳ 11",
+    "author": "Ռ․ Ստեփանյան, Ա․ Թորոսյան, Ս․ Մարտիրոսյան, Շ․ Ամիրխանյան, Լ․ Մատինյան",
+    "publisher": "Զանգակ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=9",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-11-b50c9cce7612",
+    "grade": 11,
+    "subject": "Կենսաբանություն",
+    "title": "Կենսաբանություն 11 (հումանիտար հոսքի համար)",
+    "author": "Է. Գևորգյան, Ֆ. Դանիելյան, Ա. Եսայան, Գ. Սևոյան",
+    "publisher": "Աստղիկ Գրատուն",
+    "source": "https://dshh.am/am/digit_textbooks/?page=9",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-11-4af687d4c271",
+    "grade": 11,
+    "subject": "Հայ գրականություն",
+    "title": "Հայ գրականություն 11",
+    "author": "Ա․ Մակարյան, Ա․ Ջրբաշյան, Հ․ Հովհաննիսյան",
+    "publisher": "Էդիթ Պրինտ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=9",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-11-82b4fe67e178",
+    "grade": 11,
+    "subject": "Հայ գրականություն",
+    "title": "Հայ գրականություն 11",
+    "author": "Դ․ Գասպարյան",
+    "publisher": "Տիգրան Մեծ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=9",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-11-a9ddd801e206",
+    "grade": 11,
+    "subject": "Հայաստանի պատմություն",
+    "title": "Հայոց պատմություն 11 (ընդհանուր և բնագիտամաթեմատիկական հոսքեր)",
+    "author": "Ա․ Մելքոնյան, Պ․ Չոբանյան, Ա․ Սիմոնյան, Ա․ Նազարյան, Վ․ Բարխուդարյան, Է․ Գևորգյան, Կ․ Խաչատրյան",
+    "publisher": "Զանգակ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=9",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-11-1d624cba4f4c",
+    "grade": 11,
+    "subject": "Հայաստանի պատմություն",
+    "title": "Հայոց պատմություն 11 (հումանիտար հոսք)",
+    "author": "Ա. Մելքոնյան, Վ․ Բարխուդարյան, Գ․ Հարությունյան, Պ․ Չոբանյան, Ա․ Սիմոնյան, Ա․ Նազարյան",
+    "publisher": "Զանգակ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=9",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-11-1a3187502f65",
+    "grade": 11,
+    "subject": "Հայոց լեզու",
+    "title": "Հայոց լեզու 11",
+    "author": "Հ․ Զաքարյան, Յ․ Ավետիսյան, Գ․ Մկրտչյան, Լ․ Գրիգորյան",
+    "publisher": "Զանգակ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=9",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-11-2a9195f117bf",
+    "grade": 11,
+    "subject": "Հանրահաշիվ",
+    "title": "Հանրահաշիվ 11",
+    "author": "Գագիկ Աղեկյան",
+    "publisher": "Էդիթ Պրինտ",
+    "year": 2026,
+    "source": "https://dshh.am/am/list_of_guaranteed",
+    "sourceKind": "approval"
+  },
+  {
+    "id": "hy-11-f90f556b4703",
+    "grade": 11,
+    "subject": "Մաթեմատիկա",
+    "title": "Կենսաբանություն 11 (ընդհանուր և բնագիտամաթեմատիկական հոսքերի համար)",
+    "author": "Է. Գևորգյան, Ֆ. Դանիելյան, Ա. Եսայան, Գ. Սևոյան",
+    "publisher": "Աստղիկ Գրատուն",
+    "source": "https://dshh.am/am/digit_textbooks/?page=9",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-11-c9d76fd345e8",
+    "grade": 11,
+    "subject": "Մաթեմատիկա",
+    "title": "Քիմիա 11 (ընդհանուր և բնագիտամաթեմատիկական հոսք)",
+    "author": "Լ. Սահակյան , Ա. Խաչատրյան",
+    "publisher": "Զանգակ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=9",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-11-db295c277eb3",
+    "grade": 11,
+    "subject": "Նախնական զինվորական պատրաստություն",
+    "title": "Նախնական զինվորական պատրաստություն 11",
+    "author": "Վ. Օհանյան, Ս․ Մարգարյան, Լ․ Ղազարյան, Վ․ Առաքելյան, Վ․ Աստանյան, Ֆ․ Երիցյան, Ռ․ Ալավերդյան, Հ․ Մաթևոսյան, Ա․ Վիրաբյան",
+    "publisher": "Աստղիկ Գրատուն",
+    "source": "https://dshh.am/am/digit_textbooks/?page=9",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-11-8a31d4ae62bc",
+    "grade": 11,
+    "subject": "Ռուսաց լեզու",
+    "title": "Ռուսաց լեզու 11",
+    "author": "Է․ Ավակովա, Ռ․ Սարգսյան, Ա․ Հայրապետյան",
+    "publisher": "Անտարես",
+    "year": 2026,
+    "source": "https://dshh.am/am/list_of_guaranteed",
+    "sourceKind": "approval"
+  },
+  {
+    "id": "hy-11-3b030513d694",
+    "grade": 11,
+    "subject": "Ռուսաց լեզու",
+    "title": "Ռուսաց լեզու 11",
+    "author": "Տ․ Բաբայան, Կ․ Սարգսյան",
+    "publisher": "Արեգ 93",
+    "year": 2026,
+    "source": "https://dshh.am/am/list_of_guaranteed",
+    "sourceKind": "approval"
+  },
+  {
+    "id": "hy-11-0111704b2770",
+    "grade": 11,
+    "subject": "Քիմիա",
+    "title": "Քիմիա (հումանիտար հոսքի համար) 11",
+    "author": "Լ. Սահակյան",
+    "publisher": "Անտարես",
+    "source": "https://dshh.am/am/digit_textbooks/?page=9",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-11-e9e3dcea74f9",
+    "grade": 11,
+    "subject": "Ֆրանսերեն",
+    "title": "Ֆրանսերեն 11",
+    "author": "Վ. Ստեփանյան, Դ․ Ղազարյան, Ա․ Եղիազարյան",
+    "publisher": "Մանմար",
+    "source": "https://dshh.am/am/digit_textbooks/?page=9",
+    "sourceKind": "catalog"
+  }
+]

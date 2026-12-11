@@ -1,0 +1,270 @@
+[
+  {
+    "id": "hy-9-810f44656bf9",
+    "grade": 9,
+    "subject": "Անգլերեն",
+    "title": "Անգլերեն 9",
+    "author": "Ն․ Սահակյան, Լ․ Ստեփանյան, Գ․ Մելիքյան, Ա․ Առաքելյան",
+    "publisher": "Հայաստանի մանուկներ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=8",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-9-dcaab29006c8",
+    "grade": 9,
+    "subject": "Անգլերեն",
+    "title": "Անգլերեն 9",
+    "author": "Մ․ Ամիրաղյան, Կ․ Պողոսյան, Կ․ Տոնոյան, Գ․ Վարդանյան",
+    "publisher": "ՄԱՐԻ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=8",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-9-73e2020d809e",
+    "grade": 9,
+    "subject": "Գերմաներեն",
+    "title": "Գերմաներեն 9",
+    "author": "Մ․ Մաթևոսյան, Ս․ Հայթյան",
+    "publisher": "Արևիկ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=8",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-9-8c3d7d61c917",
+    "grade": 9,
+    "subject": "Գերմաներեն",
+    "title": "Գերմաներեն 9",
+    "publisher": "Մասնակցային դպրոց",
+    "source": "https://dshh.am/am/digit_textbooks/?page=8",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-9-31fc487a1912",
+    "grade": 9,
+    "subject": "Գրականություն",
+    "title": "Գրականություն 9",
+    "author": "Ա․ Նիկողոսյան, Ա․ Վարդանյան",
+    "publisher": "Անտարես",
+    "source": "https://dshh.am/am/digit_textbooks/?page=8",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-9-e530ea33ccef",
+    "grade": 9,
+    "subject": "Գրականություն",
+    "title": "Գրականություն 9",
+    "author": "Թ․ Թովմասյան",
+    "publisher": "Էդիթ Պրինտ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=8",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-9-67221328214c",
+    "grade": 9,
+    "subject": "Երաժշտություն",
+    "title": "Երաժշտություն 9",
+    "author": "Ա․ Ավանեսով",
+    "publisher": "Զանգակ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=8",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-9-6b2ac9f77e6f",
+    "grade": 9,
+    "subject": "Երկրաչափություն",
+    "title": "Երկրաչափություն 9",
+    "author": "Ս․ Հակոբյան, Ն․ Ղազարյան",
+    "publisher": "Զանգակ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=8",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-9-7808dea7a8c2",
+    "grade": 9,
+    "subject": "Երկրաչափություն",
+    "title": "Երկրաչափություն 9",
+    "author": "Գ․ Աղեկյան",
+    "publisher": "Էդիթ Պրինտ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=8",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-9-fcfe9c6c81ce",
+    "grade": 9,
+    "subject": "Թվային գրագիտություն և համակարգչային գիտություն",
+    "title": "ԹԳՀԳ 9",
+    "author": "Գ․ Վելիջանյան, Ժ․ Ասլանյան",
+    "publisher": "Անտարես",
+    "source": "https://dshh.am/am/digit_textbooks/?page=8",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-9-af8ffe83762c",
+    "grade": 9,
+    "subject": "Կենսաբանություն",
+    "title": "Կենսաբանություն 9",
+    "author": "Գ․ Միրզոյան",
+    "publisher": "Տիգրան Մեծ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=7",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-9-b7b99215408f",
+    "grade": 9,
+    "subject": "Կերպարվեստ",
+    "title": "Կերպարվեստ 9",
+    "author": "Ա․ Հակոբյան, Ս․ Գրիգորյան",
+    "publisher": "Անտարես",
+    "source": "https://dshh.am/am/digit_textbooks/?page=8",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-9-c86a5ea280e7",
+    "grade": 9,
+    "subject": "Հայաստանի աշխարհագրություն",
+    "title": "Հայաստանի աշխարհագրություն 9",
+    "author": "Ա․ Պոտոսյան, Վ․ Ասատրյան",
+    "publisher": "Զանգակ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=7",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-9-a89bc0d8d06a",
+    "grade": 9,
+    "subject": "Հայաստանի աշխարհագրություն",
+    "title": "Հայաստանի աշխարհագրություն 9",
+    "author": "Մ․ Մանասյան, Ա․ Հովսեփյան",
+    "publisher": "Տիգրան Մեծ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=7",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-9-1c17b7021672",
+    "grade": 9,
+    "subject": "Հայաստանի պատմություն",
+    "title": "Համաշխարհային պատմություն 9",
+    "author": "Ա․ Նազարյան, Ա․ Քոսյան, Վ․ Պետրոսյան",
+    "publisher": "Զանգակ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=8",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-9-3aed1f8bb411",
+    "grade": 9,
+    "subject": "Հայաստանի պատմություն",
+    "title": "Հայաստանի պատմություն 9",
+    "author": "Գ. Կեսոյան, Վ. Հակոբյան, Ն. Հովսեփյան, Հ․ Վարդանյան, Ա․ Խառատյան, Տ․ Համբարձումյան, Ա․ Թադևոսյան",
+    "publisher": "Մասնակցային դպրոց",
+    "source": "https://dshh.am/am/digit_textbooks/?page=8",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-9-8579cf4a2871",
+    "grade": 9,
+    "subject": "Հայոց լեզու",
+    "title": "Հայոց լեզու 9",
+    "author": "Հ․ Զաքարյան, Յ․ Ավետիսյան, Գ․ Մկրտչյան, Լ․ Գրիգորյան",
+    "publisher": "Զանգակ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=7",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-9-97b8397374be",
+    "grade": 9,
+    "subject": "Հանրահաշիվ",
+    "title": "Հանրահաշիվ 9",
+    "author": "Հ․ Միքայելյան",
+    "publisher": "Արեգ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=7",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-9-ec40ccd9eb3d",
+    "grade": 9,
+    "subject": "Հանրահաշիվ",
+    "title": "Հանրահաշիվ 9",
+    "author": "Ս․ Գոգյան, Վ․ Դիլանյան, Տ․ Չթչյան",
+    "publisher": "Քառակուսի",
+    "source": "https://dshh.am/am/digit_textbooks/?page=7",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-9-f7f461e9f614",
+    "grade": 9,
+    "subject": "Հասարակագիտություն",
+    "title": "Հասարակագիտություն 9",
+    "author": "Կ․ Հարությունյան, Տ․ Սիմոնյան, Ա․ Մանուչարյան, Ն․ Գալստյան",
+    "publisher": "Զանգակ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=8",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-9-f7a8e49de876",
+    "grade": 9,
+    "subject": "Նախնական զինվորական պատրաստություն",
+    "title": "Նախնական զինվորական պատրաստություն 9",
+    "author": "Վ․ Օհանյան, Ս. Մարգարյան, Վ. Առաքելյան, Հ. Գաբրիելյան, Լ. Ղազարյան, Վ․ Աստանյան, Ռ․ Ալավերդյան, Հ․ Մաթևոսյան, Ա․ Վիրաբյան, Ս․ Հովհաննիսյան",
+    "publisher": "Աստղիկ Գրատուն",
+    "source": "https://dshh.am/am/digit_textbooks/?page=7",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-9-fe909104c856",
+    "grade": 9,
+    "subject": "Ռուսաց լեզու",
+    "title": "Ռուսաց լեզու 9",
+    "author": "Տ․ Բաբայան, Մ․ Եղիազարյան, Ս․ Սամուելյան",
+    "publisher": "Մանմար",
+    "source": "https://dshh.am/am/digit_textbooks/?page=8",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-9-4f31c08d6e8e",
+    "grade": 9,
+    "subject": "Քիմիա",
+    "title": "Քիմիա 9",
+    "author": "Ք․ Բդոյան, Զ․ Կարապետյան, Մ․ Գափոյան, Հեղ․ հրատ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=7",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-9-d5ad4b19dbd2",
+    "grade": 9,
+    "subject": "Քիմիա",
+    "title": "Քիմիա 9",
+    "author": "Ա․ Խաչատրյան, Գ․ Ներսիսյան",
+    "publisher": "Զանգակ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=8",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-9-10888d189c52",
+    "grade": 9,
+    "subject": "Ֆիզիկա",
+    "title": "Ֆիզիկա 9",
+    "author": "Գ․ Մելիքյան, Ս․ Մաիլյան",
+    "publisher": "Էդիթ Պրինտ",
+    "source": "https://dshh.am/am/digit_textbooks/?page=8",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-9-4c030be657b9",
+    "grade": 9,
+    "subject": "Ֆրանսերեն",
+    "title": "Ֆրանսերեն 9 Մաս 1",
+    "author": "Ն. Սելիվանովա, Ե․ Բերեգովսկայա",
+    "publisher": "Անտարես",
+    "source": "https://dshh.am/am/digit_textbooks/?page=7",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-9-cbaee13464a9",
+    "grade": 9,
+    "subject": "Ֆրանսերեն",
+    "title": "Ֆրանսերեն 9 Մաս 2",
+    "author": "Ն. Սելիվանովա, Ե․ Բերեգովսկայա",
+    "publisher": "Անտարես",
+    "source": "https://dshh.am/am/digit_textbooks/?page=7",
+    "sourceKind": "catalog"
+  }
+]

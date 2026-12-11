@@ -1,0 +1,125 @@
+[
+  {
+    "id": "hy-1-a2559aee6547",
+    "grade": 1,
+    "subject": "Այբբենարան",
+    "title": "Այբբենարան 1",
+    "author": "Ա․ Բալայան, Ա․Գալստյան",
+    "publisher": "Զանգակ",
+    "source": "https://lib.armedu.am/article/29762",
+    "sourceKind": "book",
+    "year": 2025
+  },
+  {
+    "id": "hy-1-cd1f8957dd0f",
+    "grade": 1,
+    "subject": "Այբբենարան",
+    "title": "Այբբենարան Մեղվիկ",
+    "author": "Ն․ Պողոսյան, Է․ Աթյան",
+    "publisher": "Մասնակցային դպրոց",
+    "source": "https://lib.armedu.am/article/40430",
+    "sourceKind": "book",
+    "year": 2025
+  },
+  {
+    "id": "hy-1-zangak-primer-2026",
+    "grade": 1,
+    "subject": "Այբբենարան",
+    "title": "Այբբենարան Զանգակ",
+    "author": "Ա. Բալայան, Ա. Գալստյան",
+    "publisher": "Զանգակ",
+    "year": 2026,
+    "source": "https://lib.armedu.am/article/40312",
+    "sourceKind": "book"
+  },
+  {
+    "id": "hy-1-8efbf48ff0ee",
+    "grade": 1,
+    "subject": "Երաժշտություն",
+    "title": "Երաժշտություն 1",
+    "author": "Ա․ Գևորգյան",
+    "publisher": "Արևիկ",
+    "source": "https://dshh.am/am/digit_textbooks",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-1-cf7e85ae2280",
+    "grade": 1,
+    "subject": "Երաժշտություն",
+    "title": "Երաժշտություն 1",
+    "author": "Ս․ Ավթանդիլյան, Ա․ Ավանեսով",
+    "publisher": "Զանգակ",
+    "source": "https://dshh.am/am/digit_textbooks",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-1-9b72cf19775f",
+    "grade": 1,
+    "subject": "Կերպարվեստ",
+    "title": "Կերպարվեստ 1",
+    "author": "Մ․Պետրոսյան, Մ․ Մանուկյան",
+    "publisher": "Զանգակ",
+    "source": "https://dshh.am/am/digit_textbooks",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-1-9af55c5aabb7",
+    "grade": 1,
+    "subject": "Մաթեմատիկա",
+    "title": "Մաթեմատիկա 1, մաս 1",
+    "author": "Ս․ Մկրտչյան",
+    "publisher": "Զանգակ",
+    "source": "https://dshh.am/am/digit_textbooks",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-1-26dcb63f2806",
+    "grade": 1,
+    "subject": "Մաթեմատիկա",
+    "title": "Մաթեմատիկա 1, մաս 2",
+    "author": "Ս․ Մկրտչյան",
+    "publisher": "Զանգակ",
+    "source": "https://dshh.am/am/digit_textbooks",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-1-b52eb25a9e75",
+    "grade": 1,
+    "subject": "Մայրենի",
+    "title": "Մայրենի 1",
+    "author": "Ջ․ Գյուլամիրյան, Ա․ Բալայան, Կ․ Չիբուխչյան",
+    "publisher": "Զանգակ",
+    "source": "https://dshh.am/am/digit_textbooks",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-1-126ce900a621",
+    "grade": 1,
+    "subject": "Մայրենի",
+    "title": "Մայրենի 1",
+    "author": "Ն․ Պողոսյան, Է․ Աթյան",
+    "publisher": "Մասնակցային դպրոց",
+    "source": "https://dshh.am/am/digit_textbooks",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-1-017a9275648e",
+    "grade": 1,
+    "subject": "Տեխնոլոգիա",
+    "title": "Տեխնոլոգիա 1",
+    "author": "Ժ․ Ավետիսյան",
+    "publisher": "Էդիթ Պրինտ",
+    "source": "https://dshh.am/am/digit_textbooks",
+    "sourceKind": "catalog"
+  },
+  {
+    "id": "hy-1-dba84575d013",
+    "grade": 1,
+    "subject": "Տեխնոլոգիա",
+    "title": "Տեխնոլոգիա 1",
+    "author": "Ս․Հովսեփյան, Ա․ Հարությունյան, Մ․ Աղաջանյան, Լ․ Վերդյան",
+    "publisher": "Տիգրան Մեծ",
+    "source": "https://dshh.am/am/digit_textbooks",
+    "sourceKind": "catalog"
+  }
+]

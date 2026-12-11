@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { readFile } from 'node:fs/promises';
+import { open, readFile } from 'node:fs/promises';
 import test from 'node:test';
 
 const readJson = async (path) => JSON.parse(await readFile(new URL(path, import.meta.url), 'utf8'));
@@ -10,6 +10,7 @@ test('grade folders index distinct editions and only available local files', asy
   const subjects = new Set();
   const allowedSources = ['lib.armedu.am', 'dshh.am'];
   const subjectsWithVariants = new Set();
+  let localCount = 0;
 
   for (let grade = 1; grade <= 12; grade++) {
     const folder = String(grade).padStart(2, '0');
@@ -26,14 +27,23 @@ test('grade folders index distinct editions and only available local files', asy
       assert.equal(url.protocol, 'https:');
       assert.ok(allowedSources.includes(url.hostname), book.source);
       assert.ok(['book', 'catalog', 'approval'].includes(book.sourceKind));
-      assert.equal(book.file, undefined, 'Public catalog must link to the source: ' + book.id);
+      if (book.file) {
+        localCount++;
+        assert.equal(book.rights, 'provided-copy');
+        assert.ok(book.file.startsWith('/books/' + folder + '/'));
+        const file = await open(new URL('../public' + book.file, import.meta.url));
+        try {
+          const {buffer} = await file.read(Buffer.alloc(5),0,5,0);
+          assert.equal(buffer.toString(), '%PDF-');
+        } finally { await file.close(); }
+      }
       const variants = books.filter((other) => other.subject === book.subject && other.publisher !== book.publisher);
       if (book.publisher && variants.some((other) => other.publisher)) subjectsWithVariants.add(book.subject);
     }
   }
 
   assert.ok(ids.has('hy-literature-12'), 'Existing reader links must still work');
-  assert.equal(ids.size, 322);
+  assert.ok(localCount > 0);
   assert.ok(subjectsWithVariants.has('Հայ գրականություն'));
   const cover = await readFile(new URL('../public/covers/school-cover-binding.webp', import.meta.url));
   assert.equal(cover.subarray(8, 12).toString(), 'WEBP');

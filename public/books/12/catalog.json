@@ -9,7 +9,9 @@
     "year": 2025,
     "source": "https://lib.armedu.am/article/29847",
     "sourceKind": "book",
-    "pages": 176
+    "pages": 176,
+    "file": "/books/12/hay-grakanutyun-12-2025.pdf",
+    "rights": "provided-copy"
   },
   {
     "id": "hy-12-2ef14460d7c1",
@@ -96,7 +98,9 @@
     "year": 2026,
     "source": "https://dshh.am/am/list_of_guaranteed",
     "sourceKind": "approval",
-    "pages": 196
+    "pages": 196,
+    "file": "/books/12/arvest-12-2026.pdf",
+    "rights": "provided-copy"
   },
   {
     "id": "hy-12-bfdb123768de",
@@ -214,7 +218,9 @@
     "source": "https://dshh.am/am/digit_textbooks/?page=11",
     "sourceKind": "catalog",
     "year": 2025,
-    "pages": 50
+    "pages": 50,
+    "file": "/books/12/yerkracaputyun-12-2025.pdf",
+    "rights": "provided-copy"
   },
   {
     "id": "hy-12-20ba5916fab6",
@@ -312,7 +318,9 @@
     "year": 2016,
     "source": "https://dshh.am/am/digit_textbooks/",
     "sourceKind": "catalog",
-    "pages": 128
+    "pages": 128,
+    "file": "/books/12/hayots-patmutyun-12-2016-general.pdf",
+    "rights": "provided-copy"
   },
   {
     "id": "hy-12-3b97d9fde88e",
@@ -334,7 +342,9 @@
     "year": 2026,
     "source": "https://dshh.am/am/list_of_guaranteed",
     "sourceKind": "approval",
-    "pages": 180
+    "pages": 180,
+    "file": "/books/12/hayots-lezu-12-2026.pdf",
+    "rights": "provided-copy"
   },
   {
     "id": "hy-12-bb1ac28e43d0",
@@ -346,7 +356,9 @@
     "year": 2025,
     "source": "https://lib.armedu.am/article/29833",
     "sourceKind": "book",
-    "pages": 70
+    "pages": 70,
+    "file": "/books/12/hanrahashiv-12-2025.pdf",
+    "rights": "provided-copy"
   },
   {
     "id": "hy-12-7f5f805ed4cd",
@@ -369,7 +381,9 @@
     "source": "https://lib.armedu.am/article/29769",
     "sourceKind": "book",
     "year": 2025,
-    "pages": 152
+    "pages": 152,
+    "file": "/books/12/hasarakagitutyun-12-2025.pdf",
+    "rights": "provided-copy"
   },
   {
     "id": "hy-12-2d4d40fb7a4d",
@@ -426,7 +440,9 @@
     "sample": true,
     "source": "https://dshh.am/am/digit_textbooks/",
     "sourceKind": "catalog",
-    "pages": 105
+    "pages": 105,
+    "file": "/books/12/russkiy-yazyk-12-manmar-2025.pdf",
+    "rights": "provided-copy"
   },
   {
     "id": "hy-12-cbba2420f05c",
